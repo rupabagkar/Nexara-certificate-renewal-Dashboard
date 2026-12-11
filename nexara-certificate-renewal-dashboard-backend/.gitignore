@@ -1,0 +1,6 @@
+target/
+.port
+.env
+*.log
+.idea/
+.vscode/

@@ -1,0 +1,3234 @@
+{
+  "files": [
+    {
+      "path": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-frontend\\vitest.config.ts",
+      "type": "config",
+      "writeMode": "patched"
+    },
+    {
+      "kind": "setup",
+      "scenarios": [],
+      "path": "src/generated/__tests__/setup.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Backend (#178) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Backend (#178)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesBackend178.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#178) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#178)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd178.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Frontend + Backend (#175) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Frontend + Backend (#175)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesFrontendBackend175.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#175) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#175)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd175.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Backend (#177) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Backend (#177)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesBackend177.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#177) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#177)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd177.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Frontend + Backend (#182) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Frontend + Backend (#182)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesFrontendBackend182.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#182) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#182)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd182.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Backend (#183) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Backend (#183)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesBackend183.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#183) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#183)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd183.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Frontend + Backend (#174) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Frontend + Backend (#174)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesFrontendBackend174.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#174) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#174)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd174.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Frontend + Backend (#181) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Frontend + Backend (#181)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesFrontendBackend181.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#181) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#181)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd181.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Frontend + Backend (#180) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Frontend + Backend (#180)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesFrontendBackend180.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#180) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#180)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd180.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Backend (#176) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Backend (#176)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesBackend176.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#176) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#176)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd176.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Frontend + Backend (#173) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Frontend + Backend (#173)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesFrontendBackend173.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#173) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#173)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd173.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part sides: Backend (#179) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part sides: Backend (#179)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartSidesBackend179.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "generic",
+      "validationType": "coverage-verification",
+      "scenarios": [
+        "Explicitly verify: Story part end (#179) (StoryPlanner's own interpretation flagged this criterion's coverage as \"unresolved\" — evidence: \"Story part end (#179)\")"
+      ],
+      "sourcePath": null,
+      "impactedComponents": [
+        "Hover-Row",
+        "Hover-Row1",
+        "Hover-Row2",
+        "Hover-Row3",
+        "Hover-Row4",
+        "Hover-Row5",
+        "Hover-Row6",
+        "01Certificate-Inventory",
+        "Hover-Column",
+        "Hover-Column1",
+        "Hover-Button-Mark-All-As-Read",
+        "01Notifications",
+        "Hover-Ix-Ix1",
+        "Hover-Toggle-Live",
+        "02Agent-Health-Activity",
+        "Hover-Button-Copy",
+        "Hover-Button-Retry-Renewal",
+        "Hover-Button-Copy-Failure-Summary",
+        "03Failure-Detail",
+        "Hover-Titles",
+        "Hover-Button-Reject",
+        "Hover-Button-Approve",
+        "04Approval-Detail",
+        "Hover-Button-Next",
+        "Hover-Row-Aud2026004815",
+        "Hover-Button-Apply-Filters",
+        "Hover-Button-Clear-All",
+        "05Audit-Trail",
+        "Hover-Button-Copy-Error-Reference",
+        "Hover-Button-Sign-In-Again",
+        "Hover-Navigation",
+        "06Unauthorized"
+      ],
+      "impactedScreens": [
+        "01 · Certificate Inventory",
+        "01 · Notifications",
+        "02 · Agent Health & Activity",
+        "03 · Failure Detail",
+        "04 · Approval Detail",
+        "05 · Audit Trail",
+        "06 · Unauthorized"
+      ],
+      "path": "src/generated/__tests__/coverage/StoryPartEnd179.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/dashboard/certificates",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "01 · Certificate Inventory",
+      "path": "src/generated/__tests__/pages/Screen01CertificateInventoryPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/01-notifications",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "01 · Notifications",
+      "path": "src/generated/__tests__/pages/Screen01NotificationsPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/dashboard/agents",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "02 · Agent Health & Activity",
+      "path": "src/generated/__tests__/pages/Screen02AgentHealthActivityPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/dashboard/failures",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "03 · Failure Detail",
+      "path": "src/generated/__tests__/pages/Screen03FailureDetailPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/dashboard/approvals",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "04 · Approval Detail",
+      "path": "src/generated/__tests__/pages/Screen04ApprovalDetailPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/dashboard/audit-trail",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "05 · Audit Trail",
+      "path": "src/generated/__tests__/pages/Screen05AuditTrailPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "page",
+      "sourcePath": "/dashboard/unauthorized",
+      "scenarios": [
+        "renders page",
+        "renders page container"
+      ],
+      "screenName": "06 · Unauthorized",
+      "path": "src/generated/__tests__/pages/Screen06UnauthorizedPage.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "apiClient behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/apiClient.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "errorFormatter behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/errorFormatter.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "errorLogger behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/errorLogger.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "SEO behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/SEO.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "ErrorBoundary behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/ErrorBoundary.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "IconFallbacks behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/IconFallbacks.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "useFocusTrap behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/useFocusTrap.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "FileUpload behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/FileUpload.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "ThemeProvider behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/ThemeProvider.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "analytics behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/analytics.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "pagination behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/pagination.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "filtering behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/filtering.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "ToastContext behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/ToastContext.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "LayoutNormalizer behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/LayoutNormalizer.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "env behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/env.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "CardSkeleton behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/CardSkeleton.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "FormSkeleton behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/FormSkeleton.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "PageSkeleton behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/PageSkeleton.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "ListSkeleton behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/ListSkeleton.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "TableSkeleton behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/TableSkeleton.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "Spinner behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/Spinner.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "ThemeToggle behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/ThemeToggle.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "Layout behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/Layout.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "queryClient behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/queryClient.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "seo behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/seo.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "i18nConfig behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/i18nConfig.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "i18nIndex behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/i18nIndex.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "useSocket behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/useSocket.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "webVitals behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/webVitals.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "routes behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/routes.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "App behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/App.test.tsx",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/activityService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/activityService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/approvalService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/approvalService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/auditTrailService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/auditTrailService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/certificateService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/certificateService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/configService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/configService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/decisionService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/decisionService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/escalatedDecisionService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/escalatedDecisionService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/escalatedService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/escalatedService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/failureService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/failureService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/healthService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/healthService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/permissionService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/permissionService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/retryService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/retryService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/triggerService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/triggerService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "infrastructure",
+      "sourcePath": null,
+      "scenarios": [
+        "services/validateDecisionService behaviour"
+      ],
+      "path": "src/generated/__tests__/infrastructure/services/validateDecisionService.test.ts",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/controller/ApprovalsControllerTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/controller/ApprovalsControllerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/controller/EscalationsControllerTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/controller/EscalationsControllerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/controller/AuditTrailControllerTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/controller/AuditTrailControllerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/controller/RenewalsControllerTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/controller/RenewalsControllerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/controller/UsersControllerTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/controller/UsersControllerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/controller/AgentsControllerTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/controller/AgentsControllerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/controller/CertificatesControllerTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/controller/CertificatesControllerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/service/UsersServiceTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/service/UsersServiceTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/ApprovalsStoreTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/ApprovalsStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/EscalationsStoreTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/EscalationsStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/AuditTrailsStoreTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/AuditTrailsStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/RenewalsStoreTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/RenewalsStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/UsersStoreTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/UsersStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/AgentsStoreTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/AgentsStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/CertificatesStoreTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/CertificatesStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/NotificationsStoreTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/NotificationsStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/ApiContractTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/ApiContractTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/ContractValidationTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/ContractValidationTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/ApiResultsTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/ApiResultsTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/RequestFieldsTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/RequestFieldsTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/DesignDataTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/DesignDataTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/SessionTokensTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/SessionTokensTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/AppEnvironmentTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/AppEnvironmentTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/InMemoryStoreTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/InMemoryStoreTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/StoreValuesTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/StoreValuesTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/PagingPageListTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/PagingPageListTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/PagingTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/PagingTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/ApiExceptionTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/ApiExceptionTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/ApiResponseTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/ApiResponseTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/GlobalExceptionHandlerTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/GlobalExceptionHandlerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/ApiSupportTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/ApiSupportTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/DateOrderTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/DateOrderTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/RequestValidationTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/RequestValidationTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/ValidationExceptionHandlerTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/ValidationExceptionHandlerTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/ApplicationTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/ApplicationTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/StoreValuesEdgesTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/StoreValuesEdgesTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/InMemoryStoreRulesTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/InMemoryStoreRulesTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/controller/HealthControllerRootTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/controller/HealthControllerRootTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/AppEnvironmentConfigurationTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/AppEnvironmentConfigurationTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/config/RateLimitFilterTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/config/RateLimitFilterTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/RequestValidationKindsTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/RequestValidationKindsTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/support/ApiResponseFieldsTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/support/ApiResponseFieldsTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/ApprovalsRecordTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/ApprovalsRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/EscalationsRecordTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/EscalationsRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/AuditTrailsRecordTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/AuditTrailsRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/RenewalsRecordTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/RenewalsRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/UsersRecordTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/UsersRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/AgentsRecordTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/AgentsRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/CertificatesRecordTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/CertificatesRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "kind": "backend",
+      "framework": "spring-boot",
+      "testRunner": "junit",
+      "sourcePath": "c:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-backend",
+      "scenarios": [
+        "Spring Boot API test: src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/NotificationsRecordTest.java"
+      ],
+      "path": "src/test/java/com/nexaracertificaterenewaldashboard/api/persistence/NotificationsRecordTest.java",
+      "type": "test",
+      "writeMode": "create"
+    },
+    {
+      "path": "e2e/support/forms.ts",
+      "type": "e2e"
+    },
+    {
+      "path": "e2e/app.spec.ts",
+      "type": "e2e"
+    },
+    {
+      "path": "playwright.config.ts",
+      "type": "e2e"
+    }
+  ],
+  "framework": "react",
+  "testRunner": "vitest",
+  "skipped": [
+    {
+      "kind": "component",
+      "componentName": "Hover-Row",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverRow (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Row1",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverRow1 (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Row2",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverRow2 (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Row3",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverRow3 (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Row4",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverRow4 (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Row5",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverRow5 (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Row6",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverRow6 (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "01Certificate-Inventory",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen01CertificateInventory (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Column",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverColumn (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Column1",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverColumn1 (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Mark-All-As-Read",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonMarkAllAsRead (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "01Notifications",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen01Notifications (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Ix-Ix1",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverIxIx1 (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Toggle-Live",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverToggleLive (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "02Agent-Health-Activity",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen02AgentHealthActivity (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Copy",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonCopy (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Retry-Renewal",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonRetryRenewal (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Copy-Failure-Summary",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonCopyFailureSummary (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "03Failure-Detail",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen03FailureDetail (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Titles",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverTitles (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Reject",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonReject (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Approve",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonApprove (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "04Approval-Detail",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen04ApprovalDetail (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Next",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonNext (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Row-Aud2026004815",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverRowAud2026004815 (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Apply-Filters",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonApplyFilters (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Clear-All",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonClearAll (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "05Audit-Trail",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen05AuditTrail (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Copy-Error-Reference",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonCopyErrorReference (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Button-Sign-In-Again",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverButtonSignInAgain (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "Hover-Navigation",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/HoverNavigation (the component is part of its page)"
+    },
+    {
+      "kind": "component",
+      "componentName": "06Unauthorized",
+      "sourcePath": null,
+      "coverage": "none",
+      "reason": "no generated file at src/generated/generated/components/Screen06Unauthorized (the component is part of its page)"
+    }
+  ],
+  "backendTestRun": {
+    "ran": true,
+    "passed": 102,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 33763,
+    "error": null,
+    "command": "mvnw test",
+    "framework": "spring-boot",
+    "coverage": {
+      "statements": 58.29,
+      "branches": 45.24,
+      "functions": 71.78,
+      "lines": 59.99,
+      "thresholdMet": false
+    },
+    "coverageThresholds": {
+      "statements": 90,
+      "branches": 80,
+      "functions": 90,
+      "lines": 90
+    }
+  },
+  "dependencySetup": {
+    "status": "installed",
+    "packages": [
+      "@vitest/coverage-v8"
+    ]
+  },
+  "sanitizer": {
+    "filesScanned": 75,
+    "filesFixed": 0,
+    "fixCount": 0
+  },
+  "testRun": {
+    "ran": true,
+    "passed": 171,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 98158,
+    "error": "Command failed: npx vitest run --reporter=json --outputFile=design/reports/vitest-results.json --coverage --coverage.reporter=json-summary --coverage.reportsDirectory=coverage --coverage.reportOnFailure\n\u001b[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:\n  - `__dirname` (vitest.config.ts:34:25). Use `import.meta.dirname` instead\nSet `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.\u001b[39m\n(node:22308) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30828) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:4936) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30348) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:23932) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40568) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30644) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:21032) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:36924) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:29416) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40936) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37952) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:26788) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\nError: Not implemented: window.alert\n    at module.exports (C:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-frontend\\node_modules\\jsdom\\lib\\jsdom\\browser\\not-implemented.js:9:17)\n    at C:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-frontend\\node_modules\\jsdom\\lib\\jsdom\\browser\\Window.js:898:7\n    at handleUpload (C:/Users/a823496/Documents/Nexara-App/Nexara-certificate-renewal-Dashboard/nexara-certificate-renewal-dashboard-frontend/src/components/FileUpload.tsx:9:7)\n    at onChange (C:/Users/a823496/Documents/Nexara-App/Nexara-certificate-renewal-Dashboard/nexara-certificate-renewal-dashboard-frontend/src/components/FileUpload.tsx:40:13)\n    at executeDispatch (C:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:20804:9)\n    at runWithFiberInDEV (C:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:1048:13)\n    at processDispatchQueue (C:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:20854:19)\n    at C:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:21423:9\n    at batchedUpdates$1 (C:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:3437:40)\n    at dispatchEventForPluginEventSystem (C:\\Users\\a823496\\Documents\\Nexara-App\\Nexara-certificate-renewal-Dashboard\\nexara-certificate-renewal-dashboard-frontend\\node_modules\\react-dom\\cjs\\react-dom-client.development.js:21008:7) undefined\n(node:3464) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25920) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:27992) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:27768) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:5616) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:22624) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:17928) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:22284) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:24948) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:22204) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40856) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:13812) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:13492) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:32224) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:18508) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:16388) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:2312) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:29788) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40584) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:36816) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:5228) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:20772) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:35552) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:27988) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:19488) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:7304) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:33668) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25620) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:36220) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37852) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:34464) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14828) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:9048) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37444) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:5132) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37768) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:34692) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:3248) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:17404) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37616) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37328) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28076) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:4140) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:36456) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28000) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25776) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:8976) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38544) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:27608) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28144) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:22100) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:31156) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:2936) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:22160) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14648) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:27344) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37748) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:11056) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:33300) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:35908) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:20336) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:31076) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:10668) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:11708) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:27124) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38052) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30184) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:35796) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:23240) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:12468) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25200) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:26052) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:15280) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:33092) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25900) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:33204) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:20152) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:26464) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:28184) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25412) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:23748) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:26776) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:19376) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38436) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:33892) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:29668) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:31868) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:19800) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:3932) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25792) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:15668) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14828) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38864) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:16716) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:21636) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37160) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:36904) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:16396) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:34772) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:3140) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14700) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:24204) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+    "coverage": {
+      "statements": 41.01,
+      "branches": 32.03,
+      "functions": 28.38,
+      "lines": 42.41,
+      "raw": {
+        "statements": {
+          "covered": 1047,
+          "total": 2553
+        },
+        "branches": {
+          "covered": 779,
+          "total": 2432
+        },
+        "functions": {
+          "covered": 235,
+          "total": 828
+        },
+        "lines": {
+          "covered": 981,
+          "total": 2313
+        }
+      },
+      "files": {
+        "src/App.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/api/client.ts": {
+          "statements": 97.43,
+          "branches": 87.5,
+          "functions": 100,
+          "lines": 97.43
+        },
+        "src/api/types.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/api/utils/filtering.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/api/utils/pagination.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/api/utils/queryKeys.ts": {
+          "statements": 0,
+          "branches": 100,
+          "functions": 100,
+          "lines": 0
+        },
+        "src/components/ErrorBoundary.tsx": {
+          "statements": 93.33,
+          "branches": 92.3,
+          "functions": 100,
+          "lines": 93.33
+        },
+        "src/components/FileUpload.tsx": {
+          "statements": 100,
+          "branches": 90,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonApplyFilters.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonApprove.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonClearAll.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonCopy.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonCopyErrorReference.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonCopyFailureSummary.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonMarkAllAsRead.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonNext.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonReject.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonRetryRenewal.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverButtonSignInAgain.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverColumn.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverColumn1.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverIxIx1.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverNavigation.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverRow.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverRow1.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverRow2.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverRow3.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverRow4.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverRow5.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverRow6.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverRowAud2026004815.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverTitles.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/HoverToggleLive.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/IconFallbacks.tsx": {
+          "statements": 97.77,
+          "branches": 100,
+          "functions": 100,
+          "lines": 96.55
+        },
+        "src/components/SEO.tsx": {
+          "statements": 100,
+          "branches": 89.65,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen01CertificateInventory.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen01Notifications.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen02AgentHealthActivity.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen03FailureDetail.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen04ApprovalDetail.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen05AuditTrail.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Screen06Unauthorized.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/Spinner.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/ThemeProvider.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 80,
+          "lines": 100
+        },
+        "src/components/ThemeToggle.tsx": {
+          "statements": 100,
+          "branches": 75,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/types.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/layout/Layout.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/layout/LayoutNormalizer.tsx": {
+          "statements": 100,
+          "branches": 94.73,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/skeletons/CardSkeleton.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/skeletons/FormSkeleton.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/skeletons/ListSkeleton.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/skeletons/PageSkeleton.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/components/skeletons/TableSkeleton.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/config/env.ts": {
+          "statements": 71.42,
+          "branches": 87.5,
+          "functions": 100,
+          "lines": 71.42
+        },
+        "src/config/seo.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/contexts/ToastContext.tsx": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/hooks/useFocusTrap.ts": {
+          "statements": 100,
+          "branches": 91.3,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/hooks/useSocket.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/i18n/config.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/i18n/index.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/lib/analytics.ts": {
+          "statements": 82.35,
+          "branches": 81.25,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/lib/queryClient.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/lib/web-vitals.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/pages/DashboardAgentsPage.tsx": {
+          "statements": 29.96,
+          "branches": 18.15,
+          "functions": 13.4,
+          "lines": 32.85
+        },
+        "src/pages/DashboardApprovalsPage.tsx": {
+          "statements": 29.61,
+          "branches": 24.27,
+          "functions": 15.85,
+          "lines": 31.32
+        },
+        "src/pages/DashboardAuditTrailPage.tsx": {
+          "statements": 32.07,
+          "branches": 22.87,
+          "functions": 16.36,
+          "lines": 33.33
+        },
+        "src/pages/DashboardCertificatesPage.tsx": {
+          "statements": 23.71,
+          "branches": 17.91,
+          "functions": 10.25,
+          "lines": 25.72
+        },
+        "src/pages/DashboardFailuresPage.tsx": {
+          "statements": 17.35,
+          "branches": 27.86,
+          "functions": 5.33,
+          "lines": 18.46
+        },
+        "src/pages/DashboardUnauthorizedPage.tsx": {
+          "statements": 20.94,
+          "branches": 18.66,
+          "functions": 5.08,
+          "lines": 21.83
+        },
+        "src/pages/Screen01NotificationsPage.tsx": {
+          "statements": 25.07,
+          "branches": 20.98,
+          "functions": 10.25,
+          "lines": 26.58
+        },
+        "src/pages/api-docs.tsx": {
+          "statements": 0,
+          "branches": 100,
+          "functions": 0,
+          "lines": 0
+        },
+        "src/pages/routes.tsx": {
+          "statements": 60,
+          "branches": 100,
+          "functions": 25,
+          "lines": 100
+        },
+        "src/services/activityService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/apiClient.ts": {
+          "statements": 84.84,
+          "branches": 66.66,
+          "functions": 66.66,
+          "lines": 100
+        },
+        "src/services/approvalService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/auditTrailService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/certificateService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/configService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/decisionService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/escalatedDecisionService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/escalatedService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/failureService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/healthService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/permissionService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/retryService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/triggerService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/services/validateDecisionService.ts": {
+          "statements": 100,
+          "branches": 100,
+          "functions": 100,
+          "lines": 100
+        },
+        "src/utils/errorFormatter.ts": {
+          "statements": 95.74,
+          "branches": 89.13,
+          "functions": 100,
+          "lines": 95.65
+        },
+        "src/utils/errorLogger.ts": {
+          "statements": 64.7,
+          "branches": 46.15,
+          "functions": 100,
+          "lines": 64.7
+        }
+      },
+      "sourceFile": "coverage/coverage-summary.json"
+    },
+    "command": "npx vitest run --reporter=json --outputFile=design/reports/vitest-results.json --coverage --coverage.reporter=json-summary --coverage.reportsDirectory=coverage --coverage.reportOnFailure",
+    "coverageEnabled": true,
+    "exitReason": "7 test file(s) failed to run (load/compile error) — 0 individual test failures",
+    "outputTail": "ode:23748) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:26776) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:19376) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38436) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:33892) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:29668) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:31868) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:19800) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:3932) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:25792) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:15668) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14828) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:38864) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:16716) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:21636) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:37160) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:36904) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:16396) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:34772) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:3140) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:14700) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:24204) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+    "outputExcerpt": "JSON report written to C:/Users/a823496/Documents/Nexara-App/Nexara-certificate-renewal-Dashboard/nexara-certificate-renewal-dashboard-frontend/design/reports/vitest-results.json\n(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:\n  - `__dirname` (vitest.config.ts:34:25). Use `import.meta.dirname` instead\nSet `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.\n(node:22308) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30828) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:4936) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:30348) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:23932) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:40568) ExperimentalWarning: localStorage is not available because --localstorage-file was not provid…"
+  },
+  "acTraceability": {
+    "totalCriteria": 79,
+    "mappedCriteria": 79,
+    "unmappedCriteria": 0,
+    "coveragePct": 100
+  },
+  "qualityGates": {
+    "total": 4,
+    "passed": 4,
+    "warned": 0
+  },
+  "confidence": {
+    "timestamp": "2026-12-03T10:19:37.839Z",
+    "overall": 100,
+    "band": "high",
+    "breakdown": {
+      "generation": 25,
+      "execution": 35,
+      "sanitizer": 15,
+      "traceability": 20,
+      "qualityGates": 5
+    },
+    "signals": {
+      "testsGenerated": 125,
+      "testsRan": true,
+      "testFailures": 0,
+      "sanitizerFixCount": 0,
+      "acCoveragePct": 100,
+      "gatePassRatio": 1
+    }
+  },
+  "flakyDetection": {
+    "suspectCount": 0,
+    "historyWindow": 5,
+    "runVariance": 0
+  },
+  "apiContractChecks": {
+    "expectedContracts": 16,
+    "matchedContracts": 0,
+    "missingContracts": 16,
+    "coveragePct": 0
+  },
+  "mutationLane": {
+    "enabled": false,
+    "ran": false,
+    "status": "skipped",
+    "score": null
+  }
+}

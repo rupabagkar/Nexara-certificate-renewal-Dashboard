@@ -1,0 +1,480 @@
+/* agent-studio: generated from the inline styles of Screen01NotificationsPage.tsx; colours are tokens (src/styles/tokens.css). */
+
+.div01Notifications {
+  background-color: var(--ds-color-gray-50);
+}
+
+.drawer01Notifications {
+  background-color: var(--ds-color-gray-50);
+  box-shadow: 0px 12px 32px 0px var(--ds-color-slate-900-a12);
+}
+
+.drawerHeader {
+  background-color: var(--ds-color-white);
+}
+
+.notifications {
+  color: var(--ds-color-slate-900);
+  font-size: 18px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 23px;
+}
+
+.pill3Unread {
+  background-color: var(--ds-color-gray-100);
+  border-radius: 999px;
+}
+
+.p3Unread {
+  color: var(--ds-color-red-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.hoverButtonMarkAll {
+  background-color: var(--ds-color-transparent);
+  border-radius: 6px;
+}
+
+.markAllAsRead {
+  color: var(--ds-color-blue-700);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.buttonX {
+  object-fit: contain;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.tabAllActive {
+  background-color: var(--ds-color-transparent);
+}
+
+.allActive {
+  color: var(--ds-color-blue-700);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 14px;
+}
+
+.all {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 14px;
+}
+
+.rectangle {
+  background-color: var(--ds-color-blue-700);
+}
+
+.divider {
+  background-color: var(--ds-color-slate-100);
+}
+
+.today30Nov2026 {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 14px;
+  letter-spacing: 0.04400000065565109px;
+  text-transform: uppercase;
+}
+
+.acAc7Tier {
+  background-color: var(--ds-color-gray-100);
+  border: 1px solid var(--ds-color-red-600);
+  border-radius: 6px;
+}
+
+.frame {
+  background-color: var(--ds-color-red-600);
+  border-radius: 999px;
+}
+
+.ellipse {
+  background-color: var(--ds-color-red-600);
+  border-radius: 9999px;
+}
+
+.p18MinAgo {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.apiPaymentsAcmeBank {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.approvalStillPending24 {
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.toPlatformOwnerS {
+  color: var(--ds-color-slate-900);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.openInInventory {
+  color: var(--ds-color-blue-700);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.acAc6Tier {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+}
+
+.frame2 {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 999px;
+}
+
+.frame3 {
+  background-color: var(--ds-color-slate-100);
+  border-radius: 999px;
+}
+
+.drawerFooter {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+}
+
+.iconLock {
+  object-fit: contain;
+}
+
+.iconTileShield {
+  object-fit: contain;
+  background-color: var(--ds-color-blue-700);
+  border-radius: 6px;
+}
+
+.acmeBank {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.row {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 6px;
+}
+
+.certificateInventory {
+  color: var(--ds-color-blue-700);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.row2 {
+  background-color: var(--ds-color-white);
+  border-radius: 6px;
+}
+
+.agentHealthActivity {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.avatarDMehra {
+  background-color: var(--ds-color-gray-100);
+  border-radius: 14px;
+}
+
+.dm {
+  color: var(--ds-color-red-600);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 13px;
+}
+
+.certificateRenewalDashboard {
+  color: var(--ds-color-slate-900);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.row3 {
+  background-color: var(--ds-color-slate-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 999px;
+  height: 31px;
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.iconBell {
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.row4 {
+  background-color: var(--ds-color-gray-50);
+  border-radius: 6px;
+}
+
+.iconChevronDown {
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.certificateInventory2 {
+  color: var(--ds-color-slate-900);
+  font-size: 24px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 29px;
+}
+
+.rowActive {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 4px;
+}
+
+.row5 {
+  background-color: var(--ds-color-white);
+  border-radius: 4px;
+}
+
+.allActive2 {
+  color: var(--ds-color-white);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.field {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+  height: 43px;
+  color: var(--ds-color-blue-500);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.refresh {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.acAc1Ac {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 8px;
+}
+
+.table {
+  width: 100%;
+  min-width: 1052px;
+  table-layout: fixed;
+}
+
+.col {
+  width: 144px;
+}
+
+.col2 {
+  width: 154px;
+}
+
+.col3 {
+  width: 94px;
+}
+
+.col4 {
+  width: 100px;
+}
+
+.col5 {
+  width: 124px;
+}
+
+.col6 {
+  width: 218px;
+}
+
+.tr {
+  background-color: var(--ds-color-slate-50);
+}
+
+.th {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 14px;
+  letter-spacing: 0.04400000065565109px;
+  text-transform: uppercase;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-slate-50);
+}
+
+.th2 {
+  color: var(--ds-color-blue-700);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 14px;
+  letter-spacing: 0.04400000065565109px;
+  text-transform: uppercase;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-slate-50);
+}
+
+.span {
+  width: 72%;
+}
+
+.span2 {
+  width: 54%;
+}
+
+.span3 {
+  width: 86%;
+}
+
+.span4 {
+  width: 46%;
+}
+
+.span5 {
+  width: 64%;
+}
+
+.span6 {
+  width: 78%;
+}
+
+.span7 {
+  width: 58%;
+}
+
+.paymentsApiGateway {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.p02Dec202614 {
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.p2DaysLeft {
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.pillEscalatedTier2 {
+  border-radius: 999px;
+}
+
+.ellipse2 {
+  border-radius: 9999px;
+}
+
+.escalatedTier2 {
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.field2 {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.buttonPrevious {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+  opacity: 0.45;
+}
+
+.previous {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.row6 {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 6px;
+}
+
+.p1 {
+  color: var(--ds-color-white);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.scrim {
+  background-color: var(--ds-color-slate-900-a50);
+}

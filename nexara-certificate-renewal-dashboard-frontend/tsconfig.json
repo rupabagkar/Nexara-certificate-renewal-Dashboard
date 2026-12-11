@@ -1,0 +1,23 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "exclude": [
+    "**/*.test.ts",
+    "**/*.test.tsx",
+    "**/*.spec.ts",
+    "**/*.spec.tsx",
+    "**/*.test.generated.ts",
+    "**/*.test.generated.tsx",
+    "**/*.spec.generated.ts",
+    "**/*.spec.generated.tsx",
+    "src/generated/__tests__/**",
+    "**/setup.ts"
+  ]
+}

@@ -1,0 +1,437 @@
+/* agent-studio: generated from the inline styles of DashboardAuditTrailPage.tsx; colours are tokens (src/styles/tokens.css). */
+
+.div05AuditTrail {
+  background-color: var(--ds-color-gray-50);
+}
+
+.hoverNavigation {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+}
+
+.row {
+  background-color: var(--ds-color-transparent);
+}
+
+.iconTileShield {
+  object-fit: contain;
+  background-color: var(--ds-color-blue-700);
+  border-radius: 6px;
+}
+
+.certificateRenewal {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.certOpsConsole {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.row2 {
+  background-color: var(--ds-color-white);
+  border-radius: 6px;
+}
+
+.iconShield {
+  object-fit: contain;
+}
+
+.certificateInventory {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.row3 {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 6px;
+}
+
+.auditTrail {
+  color: var(--ds-color-blue-700);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.divider {
+  background-color: var(--ds-color-slate-100);
+}
+
+.avatarPriyaRaman {
+  background-color: var(--ds-color-gray-100-2);
+  border-radius: 14px;
+}
+
+.pr {
+  color: var(--ds-color-orange-600);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 13px;
+}
+
+.priyaRaman {
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.certificateRenewalDashboard {
+  color: var(--ds-color-slate-900);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.row4 {
+  background-color: var(--ds-color-slate-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 999px;
+  height: 31px;
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.notifications {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+}
+
+.iconBell {
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.pill3 {
+  background-color: var(--ds-color-gray-100);
+  border-radius: 999px;
+}
+
+.p3 {
+  color: var(--ds-color-red-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.accountMenu {
+  background-color: var(--ds-color-gray-50);
+  border-radius: 6px;
+}
+
+.pillPlatformOwner {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 999px;
+}
+
+.platformOwner {
+  color: var(--ds-color-blue-700);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.iconChevronDown {
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.auditTrail2 {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.auditTrail3 {
+  color: var(--ds-color-slate-900);
+  font-size: 24px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 29px;
+}
+
+.row5 {
+  background-color: var(--ds-color-slate-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 4px;
+}
+
+.everyEscalationApprovalAnd {
+  color: var(--ds-color-blue-500);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.filters {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 8px;
+}
+
+.rowActive {
+  outline: 2px solid var(--ds-color-blue-500-3);
+  outline-offset: 2px;
+  background-color: var(--ds-color-blue-700);
+  border-radius: 999px;
+}
+
+.row6 {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 999px;
+}
+
+.allActions {
+  color: var(--ds-color-white);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.rowActive2 {
+  outline: 2px solid var(--ds-color-blue-500-3);
+  outline-offset: 2px;
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 999px;
+}
+
+.row7 {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 999px;
+}
+
+.escalationsOnly {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.dateRange {
+  color: var(--ds-color-slate-900);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 14px;
+}
+
+.field {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.input {
+  border: none;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+  flex: 1;
+}
+
+.hoverButtonClearAll {
+  background-color: var(--ds-color-transparent);
+  border-radius: 6px;
+}
+
+.clearAll {
+  color: var(--ds-color-blue-700);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.hoverButtonApplyFilters {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 6px;
+}
+
+.applyFilters {
+  color: var(--ds-color-white);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.allActions2 {
+  color: var(--ds-color-blue-700);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.governanceNote {
+  background-color: var(--ds-color-slate-100-4);
+  border-radius: 6px;
+}
+
+.table {
+  width: 100%;
+  min-width: 1126px;
+  table-layout: fixed;
+}
+
+.col {
+  width: 132px;
+}
+
+.col2 {
+  width: 96px;
+}
+
+.col3 {
+  width: 140px;
+}
+
+.col4 {
+  width: 86px;
+}
+
+.col5 {
+  width: 144px;
+}
+
+.col6 {
+  width: 220px;
+}
+
+.col7 {
+  width: 88px;
+}
+
+.tr {
+  background-color: var(--ds-color-slate-50);
+}
+
+.th {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 14px;
+  letter-spacing: 0.04400000065565109px;
+  text-transform: uppercase;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-slate-50);
+}
+
+.th2 {
+  color: var(--ds-color-blue-700);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 14px;
+  letter-spacing: 0.04400000065565109px;
+  text-transform: uppercase;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-slate-50);
+}
+
+.span {
+  width: 72%;
+}
+
+.span2 {
+  width: 54%;
+}
+
+.span3 {
+  width: 86%;
+}
+
+.span4 {
+  width: 46%;
+}
+
+.span5 {
+  width: 64%;
+}
+
+.span6 {
+  width: 78%;
+}
+
+.span7 {
+  width: 58%;
+}
+
+.tr2 {
+  background-color: var(--ds-color-white);
+}
+
+.pillSystem {
+  border-radius: 999px;
+}
+
+.ellipse {
+  border-radius: 9999px;
+}
+
+.system {
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.buttonPrevious {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+  opacity: 0.45;
+}
+
+.previous {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.p1 {
+  color: var(--ds-color-white);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}

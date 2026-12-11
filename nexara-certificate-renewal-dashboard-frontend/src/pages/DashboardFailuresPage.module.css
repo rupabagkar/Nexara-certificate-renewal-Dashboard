@@ -1,0 +1,338 @@
+/* agent-studio: generated from the inline styles of DashboardFailuresPage.tsx; colours are tokens (src/styles/tokens.css). */
+
+.div03FailureDetail {
+  background-color: var(--ds-color-gray-50);
+}
+
+.hoverNavigation {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+}
+
+.row {
+  background-color: var(--ds-color-transparent);
+}
+
+.iconTileShield {
+  object-fit: contain;
+  background-color: var(--ds-color-blue-700);
+  border-radius: 6px;
+}
+
+.acmeBank {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.certOpsConsole {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.row2 {
+  background-color: var(--ds-color-white);
+  border-radius: 6px;
+}
+
+.iconShield {
+  object-fit: contain;
+}
+
+.certificateInventory {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.row3 {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 6px;
+}
+
+.failureDetail {
+  color: var(--ds-color-blue-700);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.divider {
+  background-color: var(--ds-color-slate-100);
+}
+
+.avatarPriyaRaman {
+  background-color: var(--ds-color-gray-100-2);
+  border-radius: 14px;
+}
+
+.pr {
+  color: var(--ds-color-orange-600);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 13px;
+}
+
+.priyaRaman {
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.certificateRenewalDashboard {
+  color: var(--ds-color-slate-900);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.row4 {
+  background-color: var(--ds-color-slate-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 999px;
+  height: 31px;
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.notifications {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+}
+
+.iconBell {
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.pill3 {
+  background-color: var(--ds-color-gray-100);
+  border-radius: 999px;
+}
+
+.p3 {
+  color: var(--ds-color-red-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.row5 {
+  background-color: var(--ds-color-gray-50);
+  border-radius: 6px;
+}
+
+.iconChevronDown {
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.fail20260481 {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.backToFailuresExceptions {
+  color: var(--ds-color-blue-700);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.apiGatewayProdContoso {
+  color: var(--ds-color-slate-900);
+  font-size: 24px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 29px;
+}
+
+.ellipse {
+  background-color: var(--ds-color-red-600);
+  border-radius: 9999px;
+}
+
+.copyFailureSummary {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.acAc2Required {
+  background-color: var(--ds-color-gray-100-2);
+  border-top: 0;
+  border-right: 0;
+  border-bottom: 0;
+  border-left: 2px solid var(--ds-color-orange-600);
+  border-radius: 6px;
+}
+
+.requiredAction {
+  color: var(--ds-color-orange-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0.07800000309944154px;
+  text-transform: uppercase;
+}
+
+.removeTheUnauthorisedSan {
+  color: var(--ds-color-slate-900);
+  font-size: 18px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 27px;
+}
+
+.hoverButtonRetryRenewal {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 6px;
+}
+
+.retryRenewal {
+  color: var(--ds-color-white);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.cardFailureSummary {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 8px;
+  box-shadow: 0px 1px 3px 0px var(--ds-color-slate-900-a8);
+}
+
+.failedAwaitingHumanAction {
+  color: var(--ds-color-red-600);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.column {
+  background-color: var(--ds-color-slate-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+}
+
+.column2 {
+  background-color: var(--ds-color-gray-100);
+  border: 1px solid var(--ds-color-red-600);
+  border-radius: 6px;
+}
+
+.frame {
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+}
+
+.hoverButtonCopy {
+  background-color: var(--ds-color-transparent);
+  border-radius: 6px;
+}
+
+.copy {
+  color: var(--ds-color-blue-700);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 17px;
+}
+
+.p12Dec202612 {
+  color: var(--ds-color-orange-600);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.pillNotDeployed {
+  background-color: var(--ds-color-slate-50);
+  border-radius: 999px;
+}
+
+.ellipse2 {
+  background-color: var(--ds-color-blue-500);
+  border-radius: 9999px;
+}
+
+.notDeployed {
+  color: var(--ds-color-blue-500);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.pillRolledBack {
+  background-color: var(--ds-color-slate-100-3);
+  border-radius: 999px;
+}
+
+.ellipse3 {
+  background-color: var(--ds-color-green-700);
+  border-radius: 9999px;
+}
+
+.rolledBack {
+  color: var(--ds-color-green-700);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.noneObserved {
+  color: var(--ds-color-green-700);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.aud20261129 {
+  color: var(--ds-color-blue-700);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.row6 {
+  background-color: var(--ds-color-slate-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+  height: 45px;
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}

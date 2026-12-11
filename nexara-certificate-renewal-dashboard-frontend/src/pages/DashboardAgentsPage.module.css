@@ -1,0 +1,463 @@
+/* agent-studio: generated from the inline styles of DashboardAgentsPage.tsx; colours are tokens (src/styles/tokens.css). */
+
+.div02AgentHealthActivity {
+  background-color: var(--ds-color-gray-50);
+}
+
+.hoverNavigation {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+}
+
+.row {
+  background-color: var(--ds-color-transparent);
+}
+
+.iconTileShield {
+  object-fit: contain;
+  background-color: var(--ds-color-blue-700);
+  border-radius: 6px;
+}
+
+.acmeBank {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.certOpsConsole {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.row2 {
+  background-color: var(--ds-color-white);
+  border-radius: 6px;
+}
+
+.iconShield {
+  object-fit: contain;
+}
+
+.certificateInventory {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.row3 {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 6px;
+}
+
+.agentHealthActivity {
+  color: var(--ds-color-blue-700);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.divider {
+  background-color: var(--ds-color-slate-100);
+}
+
+.avatarAKowalski {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 14px;
+}
+
+.ak {
+  color: var(--ds-color-blue-700);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 13px;
+}
+
+.aKowalski {
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.certificateRenewalDashboard {
+  color: var(--ds-color-slate-900);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.row4 {
+  background-color: var(--ds-color-slate-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 999px;
+  height: 31px;
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.notifications {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+}
+
+.iconBell {
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.pill3 {
+  background-color: var(--ds-color-gray-100);
+  border-radius: 999px;
+}
+
+.p3 {
+  color: var(--ds-color-red-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.pillItOperationsLead {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 999px;
+}
+
+.itOperationsLead {
+  color: var(--ds-color-blue-700);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.row5 {
+  background-color: var(--ds-color-gray-50);
+  border-radius: 6px;
+}
+
+.iconChevronDown {
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.agentHealthActivity2 {
+  color: var(--ds-color-slate-900);
+  font-size: 24px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 29px;
+}
+
+.row6 {
+  background-color: var(--ds-color-slate-100-3);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 999px;
+}
+
+.frame {
+  background-color: var(--ds-color-green-700);
+  border-radius: 999px;
+}
+
+.liveUpdated1432 {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.track {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 999px;
+}
+
+.ellipse {
+  background-color: var(--ds-color-white);
+  border-radius: 9999px;
+}
+
+.hoverIxIx1 {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 6px;
+}
+
+.refresh {
+  color: var(--ds-color-white);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.frame2 {
+  background-color: var(--ds-color-orange-600);
+  border-radius: 999px;
+}
+
+.frame3 {
+  background-color: var(--ds-color-red-600);
+  border-radius: 999px;
+}
+
+.agentCardRenewalAgent {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-red-600);
+  border-radius: 6px;
+}
+
+.frame4 {
+  background-color: var(--ds-color-red-600);
+}
+
+.ellipse2 {
+  background-color: var(--ds-color-red-600);
+  border-radius: 9999px;
+}
+
+.column {
+  background-color: var(--ds-color-gray-100);
+  border-radius: 4px;
+}
+
+.lastActivity {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 15px;
+  letter-spacing: 0.04400000065565109px;
+  text-transform: uppercase;
+}
+
+.p32 {
+  color: var(--ds-color-red-600);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.viewActivityRenewalAgent {
+  color: var(--ds-color-blue-700);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.agentCardDeploymentAgent {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-orange-600);
+  border-radius: 6px;
+}
+
+.frame5 {
+  background-color: var(--ds-color-orange-600);
+}
+
+.pillWarning {
+  background-color: var(--ds-color-gray-100-2);
+  border-radius: 999px;
+}
+
+.ellipse3 {
+  background-color: var(--ds-color-orange-600);
+  border-radius: 9999px;
+}
+
+.warning {
+  color: var(--ds-color-orange-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.column2 {
+  background-color: var(--ds-color-gray-100-2);
+  border-radius: 4px;
+}
+
+.frame6 {
+  background-color: var(--ds-color-green-700);
+}
+
+.pillHealthy {
+  background-color: var(--ds-color-slate-100-3);
+  border-radius: 999px;
+}
+
+.ellipse4 {
+  background-color: var(--ds-color-green-700);
+  border-radius: 9999px;
+}
+
+.healthy {
+  color: var(--ds-color-green-700);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.column3 {
+  background-color: var(--ds-color-gray-50);
+  border-radius: 4px;
+}
+
+.cardRecentActivity {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 8px;
+  box-shadow: 0px 1px 3px 0px var(--ds-color-slate-900-a8);
+}
+
+.row7 {
+  background-color: var(--ds-color-blue-700);
+  border: 1px solid var(--ds-color-blue-700);
+  border-radius: 999px;
+}
+
+.all {
+  color: var(--ds-color-white);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.hoverRow {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 999px;
+}
+
+.field {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.table {
+  width: 100%;
+  min-width: 692px;
+  table-layout: fixed;
+}
+
+.col {
+  width: 88px;
+}
+
+.col2 {
+  width: 120px;
+}
+
+.col3 {
+  width: 192px;
+}
+
+.col4 {
+  width: 100px;
+}
+
+.tr {
+  background-color: var(--ds-color-slate-50);
+}
+
+.th {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 15px;
+  letter-spacing: 0.44px;
+  text-transform: uppercase;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-slate-50);
+}
+
+.span {
+  width: 72%;
+}
+
+.span2 {
+  width: 54%;
+}
+
+.span3 {
+  width: 86%;
+}
+
+.span4 {
+  width: 46%;
+}
+
+.span5 {
+  width: 64%;
+}
+
+.span6 {
+  width: 78%;
+}
+
+.span7 {
+  width: 58%;
+}
+
+.pillSent {
+  border-radius: 999px;
+}
+
+.ellipse5 {
+  border-radius: 9999px;
+}
+
+.sent {
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.frame7 {
+  background-color: var(--ds-color-red-600);
+  border-radius: 2px;
+}
+
+.frame8 {
+  background-color: var(--ds-color-orange-600);
+  border-radius: 2px;
+}
+
+.frame9 {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 2px;
+}
+
+.alertInfo {
+  background-color: var(--ds-color-slate-100-4);
+  border-radius: 6px;
+}

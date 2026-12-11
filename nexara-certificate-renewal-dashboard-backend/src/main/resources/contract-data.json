@@ -1,0 +1,2361 @@
+{
+  "ApprovalsService.postApprovalIdValidateDecision": {
+    "action": {
+      "table": "approvals",
+      "keyField": "approvalId",
+      "action": "validate-decision",
+      "allowed": [],
+      "answer": [
+        "approvalId",
+        "valid",
+        "rejectionReason",
+        "decisionSource"
+      ],
+      "now": [],
+      "actors": []
+    },
+    "sample": {
+      "approvalId": "Sample Approval Id",
+      "certificateName": "*.payments.acme-bank.internal",
+      "affectedService": "Payments API Gateway",
+      "affectedSystem": "PROD · Payments Cluster, eu-west-1",
+      "expiryDate": "2026-12-01T09:15:00Z",
+      "renewalWindow": "Mon 30 Nov 2026, 22:00–23:30 UTC",
+      "currentStatus": "Pending approval",
+      "escalationTier": "Sample Escalation Tier",
+      "timeToExpiry": "21 h 42 m"
+    },
+    "lookups": [
+      {
+        "match": [
+          "2026-12-02T14:00:00Z",
+          "Escalated - Tier 2",
+          "api.payments.acme-bank.internal",
+          "2026-12-01",
+          "Payments API Gateway",
+          "01 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0481",
+          "APR-4812",
+          "FAIL-2026-0481"
+        ],
+        "record": {
+          "approvalId": "APR-4812",
+          "affectedService": "Payments API Gateway",
+          "certificateName": "api.payments.acme-bank.internal",
+          "expiryDate": "2026-12-02T14:00:00Z",
+          "renewalWindow": "01 Dec · 02:00–06:00 UTC",
+          "currentStatus": "Escalated - Tier 2"
+        }
+      },
+      {
+        "match": [
+          "2026-12-03T09:30:00Z",
+          "Escalated - Tier 1",
+          "sso.identity.acme-bank.com",
+          "2026-12-02",
+          "Identity SSO",
+          "02 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0482",
+          "APR-4813",
+          "FAIL-2026-0482"
+        ],
+        "record": {
+          "approvalId": "APR-4813",
+          "affectedService": "Identity SSO",
+          "certificateName": "sso.identity.acme-bank.com",
+          "expiryDate": "2026-12-03T09:30:00Z",
+          "renewalWindow": "02 Dec · 01:00–05:00 UTC",
+          "currentStatus": "Escalated - Tier 1"
+        }
+      },
+      {
+        "match": [
+          "2026-12-05T23:59:00Z",
+          "Pending Approval",
+          "mq.events.acme-bank.internal",
+          "2026-12-04",
+          "Event Broker",
+          "04 Dec · 00:00–04:00 UTC",
+          "CERT-2026-0483",
+          "APR-4814",
+          "FAIL-2026-0483"
+        ],
+        "record": {
+          "approvalId": "APR-4814",
+          "affectedService": "Event Broker",
+          "certificateName": "mq.events.acme-bank.internal",
+          "expiryDate": "2026-12-05T23:59:00Z",
+          "renewalWindow": "04 Dec · 00:00–04:00 UTC",
+          "currentStatus": "Pending Approval"
+        }
+      },
+      {
+        "match": [
+          "2026-12-09T12:00:00Z",
+          "Renewal Scheduled",
+          "edge.cdn.acme-bank.com",
+          "2026-12-07",
+          "Public Edge CDN",
+          "07 Dec · 03:00–07:00 UTC",
+          "CERT-2026-0484",
+          "APR-4815",
+          "FAIL-2026-0484"
+        ],
+        "record": {
+          "approvalId": "APR-4815",
+          "affectedService": "Public Edge CDN",
+          "certificateName": "edge.cdn.acme-bank.com",
+          "expiryDate": "2026-12-09T12:00:00Z",
+          "renewalWindow": "07 Dec · 03:00–07:00 UTC",
+          "currentStatus": "Renewal Scheduled"
+        }
+      },
+      {
+        "match": [
+          "2026-12-18T08:00:00Z",
+          "Renewal Failed",
+          "vpn.gw.emea.acme-bank.internal",
+          "2026-12-16",
+          "Remote Access VPN",
+          "16 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0485",
+          "APR-4816",
+          "FAIL-2026-0485"
+        ],
+        "record": {
+          "approvalId": "APR-4816",
+          "affectedService": "Remote Access VPN",
+          "certificateName": "vpn.gw.emea.acme-bank.internal",
+          "expiryDate": "2026-12-18T08:00:00Z",
+          "renewalWindow": "16 Dec · 02:00–06:00 UTC",
+          "currentStatus": "Renewal Failed"
+        }
+      },
+      {
+        "match": [
+          "2026-12-24T18:45:00Z",
+          "Renewed",
+          "db.vault.acme-bank.internal",
+          "2026-12-22",
+          "Secrets Vault",
+          "22 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0486",
+          "APR-4817",
+          "FAIL-2026-0486"
+        ],
+        "record": {
+          "approvalId": "APR-4817",
+          "affectedService": "Secrets Vault",
+          "certificateName": "db.vault.acme-bank.internal",
+          "expiryDate": "2026-12-24T18:45:00Z",
+          "renewalWindow": "22 Dec · 01:00–05:00 UTC",
+          "currentStatus": "Renewed"
+        }
+      },
+      {
+        "match": [
+          "2027-02-11T10:15:00Z",
+          "Healthy",
+          "partner.api.acme-bank.com",
+          "2027-02-09",
+          "Partner API",
+          "09 Feb · 02:00–06:00 UTC",
+          "CERT-2026-0487",
+          "APR-4818",
+          "FAIL-2026-0487"
+        ],
+        "record": {
+          "approvalId": "APR-4818",
+          "affectedService": "Partner API",
+          "certificateName": "partner.api.acme-bank.com",
+          "expiryDate": "2027-02-11T10:15:00Z",
+          "renewalWindow": "09 Feb · 02:00–06:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-02T07:00:00Z",
+          "Healthy",
+          "internal.registry.acme-bank.internal",
+          "2027-02-28",
+          "Container Registry",
+          "28 Feb · 03:00–07:00 UTC",
+          "CERT-2026-0488",
+          "APR-4819",
+          "FAIL-2026-0488"
+        ],
+        "record": {
+          "approvalId": "APR-4819",
+          "affectedService": "Container Registry",
+          "certificateName": "internal.registry.acme-bank.internal",
+          "expiryDate": "2027-03-02T07:00:00Z",
+          "renewalWindow": "28 Feb · 03:00–07:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-14T06:30:00Z",
+          "Healthy",
+          "ldap.dir.acme-bank.internal",
+          "2027-03-12",
+          "Directory Services",
+          "12 Mar · 02:00–06:00 UTC",
+          "CERT-2026-0489",
+          "APR-4820",
+          "FAIL-2026-0489"
+        ],
+        "record": {
+          "approvalId": "APR-4820",
+          "affectedService": "Directory Services",
+          "certificateName": "ldap.dir.acme-bank.internal",
+          "expiryDate": "2027-03-14T06:30:00Z",
+          "renewalWindow": "12 Mar · 02:00–06:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-28T11:20:00Z",
+          "Healthy",
+          "smtp.relay.acme-bank.com",
+          "2027-03-26",
+          "Mail Relay",
+          "26 Mar · 03:00–07:00 UTC",
+          "CERT-2026-0490",
+          "APR-4821",
+          "FAIL-2026-0490"
+        ],
+        "record": {
+          "approvalId": "APR-4821",
+          "affectedService": "Mail Relay",
+          "certificateName": "smtp.relay.acme-bank.com",
+          "expiryDate": "2027-03-28T11:20:00Z",
+          "renewalWindow": "26 Mar · 03:00–07:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      }
+    ],
+    "types": {
+      "decisionSource": "string",
+      "decision": "string"
+    }
+  },
+  "ApprovalsService.postApprovalIdDecision": {
+    "action": {
+      "table": "approvals",
+      "keyField": "approvalId",
+      "action": "decision",
+      "allowed": [
+        "decision",
+        "approverComment"
+      ],
+      "answer": [
+        "approvalId",
+        "decision",
+        "decidedBy",
+        "decidedAt",
+        "updatedStatus"
+      ],
+      "now": [
+        "decidedAt"
+      ],
+      "actors": [
+        {
+          "field": "decidedBy",
+          "from": null
+        }
+      ],
+      "status": {
+        "fields": [
+          "currentStatus",
+          "updatedStatus"
+        ],
+        "choiceField": "decision",
+        "map": {
+          "approved": "Approved",
+          "approve": "Approved",
+          "approv": "Approved",
+          "rejected": "Rejected",
+          "rejecte": "Rejected",
+          "reject": "Rejected"
+        },
+        "fixed": null
+      },
+      "audit": {
+        "table": "audit-trails",
+        "fields": [
+          {
+            "field": "action",
+            "from": "action"
+          },
+          {
+            "field": "actorType",
+            "from": "actorType",
+            "request": null,
+            "actor": null
+          },
+          {
+            "field": "actorId",
+            "from": "actor",
+            "actor": null
+          },
+          {
+            "field": "certificateName",
+            "from": "record"
+          },
+          {
+            "field": "outcome",
+            "from": "outcome"
+          },
+          {
+            "field": "timestamp",
+            "from": "now"
+          },
+          {
+            "field": "approvalId",
+            "from": "record"
+          }
+        ],
+        "ownId": {
+          "field": "auditId",
+          "template": "AUD-2026-004815"
+        },
+        "actionLabel": "Decision"
+      },
+      "mirrors": [
+        {
+          "table": "certificates",
+          "field": "status"
+        }
+      ]
+    },
+    "sample": {
+      "approvalId": "Sample Approval Id",
+      "certificateName": "*.payments.acme-bank.internal",
+      "affectedService": "Payments API Gateway",
+      "affectedSystem": "PROD · Payments Cluster, eu-west-1",
+      "expiryDate": "2026-12-01T09:15:00Z",
+      "renewalWindow": "Mon 30 Nov 2026, 22:00–23:30 UTC",
+      "currentStatus": "Pending approval",
+      "escalationTier": "Sample Escalation Tier",
+      "timeToExpiry": "21 h 42 m"
+    },
+    "lookups": [
+      {
+        "match": [
+          "2026-12-02T14:00:00Z",
+          "Escalated - Tier 2",
+          "api.payments.acme-bank.internal",
+          "2026-12-01",
+          "Payments API Gateway",
+          "01 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0481",
+          "APR-4812",
+          "FAIL-2026-0481"
+        ],
+        "record": {
+          "approvalId": "APR-4812",
+          "affectedService": "Payments API Gateway",
+          "certificateName": "api.payments.acme-bank.internal",
+          "expiryDate": "2026-12-02T14:00:00Z",
+          "renewalWindow": "01 Dec · 02:00–06:00 UTC",
+          "currentStatus": "Escalated - Tier 2"
+        }
+      },
+      {
+        "match": [
+          "2026-12-03T09:30:00Z",
+          "Escalated - Tier 1",
+          "sso.identity.acme-bank.com",
+          "2026-12-02",
+          "Identity SSO",
+          "02 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0482",
+          "APR-4813",
+          "FAIL-2026-0482"
+        ],
+        "record": {
+          "approvalId": "APR-4813",
+          "affectedService": "Identity SSO",
+          "certificateName": "sso.identity.acme-bank.com",
+          "expiryDate": "2026-12-03T09:30:00Z",
+          "renewalWindow": "02 Dec · 01:00–05:00 UTC",
+          "currentStatus": "Escalated - Tier 1"
+        }
+      },
+      {
+        "match": [
+          "2026-12-05T23:59:00Z",
+          "Pending Approval",
+          "mq.events.acme-bank.internal",
+          "2026-12-04",
+          "Event Broker",
+          "04 Dec · 00:00–04:00 UTC",
+          "CERT-2026-0483",
+          "APR-4814",
+          "FAIL-2026-0483"
+        ],
+        "record": {
+          "approvalId": "APR-4814",
+          "affectedService": "Event Broker",
+          "certificateName": "mq.events.acme-bank.internal",
+          "expiryDate": "2026-12-05T23:59:00Z",
+          "renewalWindow": "04 Dec · 00:00–04:00 UTC",
+          "currentStatus": "Pending Approval"
+        }
+      },
+      {
+        "match": [
+          "2026-12-09T12:00:00Z",
+          "Renewal Scheduled",
+          "edge.cdn.acme-bank.com",
+          "2026-12-07",
+          "Public Edge CDN",
+          "07 Dec · 03:00–07:00 UTC",
+          "CERT-2026-0484",
+          "APR-4815",
+          "FAIL-2026-0484"
+        ],
+        "record": {
+          "approvalId": "APR-4815",
+          "affectedService": "Public Edge CDN",
+          "certificateName": "edge.cdn.acme-bank.com",
+          "expiryDate": "2026-12-09T12:00:00Z",
+          "renewalWindow": "07 Dec · 03:00–07:00 UTC",
+          "currentStatus": "Renewal Scheduled"
+        }
+      },
+      {
+        "match": [
+          "2026-12-18T08:00:00Z",
+          "Renewal Failed",
+          "vpn.gw.emea.acme-bank.internal",
+          "2026-12-16",
+          "Remote Access VPN",
+          "16 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0485",
+          "APR-4816",
+          "FAIL-2026-0485"
+        ],
+        "record": {
+          "approvalId": "APR-4816",
+          "affectedService": "Remote Access VPN",
+          "certificateName": "vpn.gw.emea.acme-bank.internal",
+          "expiryDate": "2026-12-18T08:00:00Z",
+          "renewalWindow": "16 Dec · 02:00–06:00 UTC",
+          "currentStatus": "Renewal Failed"
+        }
+      },
+      {
+        "match": [
+          "2026-12-24T18:45:00Z",
+          "Renewed",
+          "db.vault.acme-bank.internal",
+          "2026-12-22",
+          "Secrets Vault",
+          "22 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0486",
+          "APR-4817",
+          "FAIL-2026-0486"
+        ],
+        "record": {
+          "approvalId": "APR-4817",
+          "affectedService": "Secrets Vault",
+          "certificateName": "db.vault.acme-bank.internal",
+          "expiryDate": "2026-12-24T18:45:00Z",
+          "renewalWindow": "22 Dec · 01:00–05:00 UTC",
+          "currentStatus": "Renewed"
+        }
+      },
+      {
+        "match": [
+          "2027-02-11T10:15:00Z",
+          "Healthy",
+          "partner.api.acme-bank.com",
+          "2027-02-09",
+          "Partner API",
+          "09 Feb · 02:00–06:00 UTC",
+          "CERT-2026-0487",
+          "APR-4818",
+          "FAIL-2026-0487"
+        ],
+        "record": {
+          "approvalId": "APR-4818",
+          "affectedService": "Partner API",
+          "certificateName": "partner.api.acme-bank.com",
+          "expiryDate": "2027-02-11T10:15:00Z",
+          "renewalWindow": "09 Feb · 02:00–06:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-02T07:00:00Z",
+          "Healthy",
+          "internal.registry.acme-bank.internal",
+          "2027-02-28",
+          "Container Registry",
+          "28 Feb · 03:00–07:00 UTC",
+          "CERT-2026-0488",
+          "APR-4819",
+          "FAIL-2026-0488"
+        ],
+        "record": {
+          "approvalId": "APR-4819",
+          "affectedService": "Container Registry",
+          "certificateName": "internal.registry.acme-bank.internal",
+          "expiryDate": "2027-03-02T07:00:00Z",
+          "renewalWindow": "28 Feb · 03:00–07:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-14T06:30:00Z",
+          "Healthy",
+          "ldap.dir.acme-bank.internal",
+          "2027-03-12",
+          "Directory Services",
+          "12 Mar · 02:00–06:00 UTC",
+          "CERT-2026-0489",
+          "APR-4820",
+          "FAIL-2026-0489"
+        ],
+        "record": {
+          "approvalId": "APR-4820",
+          "affectedService": "Directory Services",
+          "certificateName": "ldap.dir.acme-bank.internal",
+          "expiryDate": "2027-03-14T06:30:00Z",
+          "renewalWindow": "12 Mar · 02:00–06:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-28T11:20:00Z",
+          "Healthy",
+          "smtp.relay.acme-bank.com",
+          "2027-03-26",
+          "Mail Relay",
+          "26 Mar · 03:00–07:00 UTC",
+          "CERT-2026-0490",
+          "APR-4821",
+          "FAIL-2026-0490"
+        ],
+        "record": {
+          "approvalId": "APR-4821",
+          "affectedService": "Mail Relay",
+          "certificateName": "smtp.relay.acme-bank.com",
+          "expiryDate": "2027-03-28T11:20:00Z",
+          "renewalWindow": "26 Mar · 03:00–07:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      }
+    ],
+    "types": {
+      "decision": "string",
+      "approverComment": "string"
+    },
+    "rules": [
+      {
+        "name": "approverComment",
+        "label": "Approver Comment",
+        "checks": [
+          {
+            "type": "requiredWhen",
+            "value": "Reject",
+            "field": "decision"
+          },
+          {
+            "type": "maxLength",
+            "value": 480
+          }
+        ],
+        "base": "string"
+      }
+    ]
+  },
+  "ApprovalsService.patchApprovalIdEscalatedDecision": {
+    "action": {
+      "table": "approvals",
+      "keyField": "approvalId",
+      "action": "escalated-decision",
+      "allowed": [
+        "decision",
+        "decidedBy",
+        "comment"
+      ],
+      "answer": [
+        "approvalId",
+        "decision",
+        "decidedBy",
+        "decidedAt",
+        "updatedStatus"
+      ],
+      "now": [
+        "decidedAt"
+      ],
+      "actors": [],
+      "status": {
+        "fields": [
+          "currentStatus",
+          "updatedStatus"
+        ],
+        "choiceField": "decision",
+        "map": {
+          "approved": "Approved",
+          "approve": "Approved",
+          "approv": "Approved",
+          "rejected": "Rejected",
+          "rejecte": "Rejected",
+          "reject": "Rejected"
+        },
+        "fixed": null
+      },
+      "audit": {
+        "table": "audit-trails",
+        "fields": [
+          {
+            "field": "action",
+            "from": "action"
+          },
+          {
+            "field": "actorType",
+            "from": "actorType",
+            "request": null,
+            "actor": "decidedBy"
+          },
+          {
+            "field": "actorId",
+            "from": "actor",
+            "actor": "decidedBy"
+          },
+          {
+            "field": "certificateName",
+            "from": "record"
+          },
+          {
+            "field": "outcome",
+            "from": "outcome"
+          },
+          {
+            "field": "timestamp",
+            "from": "now"
+          },
+          {
+            "field": "approvalId",
+            "from": "record"
+          }
+        ],
+        "ownId": {
+          "field": "auditId",
+          "template": "AUD-2026-004815"
+        },
+        "actionLabel": "Decision"
+      },
+      "mirrors": [
+        {
+          "table": "certificates",
+          "field": "status"
+        }
+      ]
+    },
+    "sample": {
+      "approvalId": "Sample Approval Id",
+      "certificateName": "*.payments.acme-bank.internal",
+      "affectedService": "Payments API Gateway",
+      "affectedSystem": "PROD · Payments Cluster, eu-west-1",
+      "expiryDate": "2026-12-01T09:15:00Z",
+      "renewalWindow": "Mon 30 Nov 2026, 22:00–23:30 UTC",
+      "currentStatus": "Pending approval",
+      "escalationTier": "Sample Escalation Tier",
+      "timeToExpiry": "21 h 42 m"
+    },
+    "lookups": [
+      {
+        "match": [
+          "2026-12-02T14:00:00Z",
+          "Escalated - Tier 2",
+          "api.payments.acme-bank.internal",
+          "2026-12-01",
+          "Payments API Gateway",
+          "01 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0481",
+          "APR-4812",
+          "FAIL-2026-0481"
+        ],
+        "record": {
+          "approvalId": "APR-4812",
+          "affectedService": "Payments API Gateway",
+          "certificateName": "api.payments.acme-bank.internal",
+          "expiryDate": "2026-12-02T14:00:00Z",
+          "renewalWindow": "01 Dec · 02:00–06:00 UTC",
+          "currentStatus": "Escalated - Tier 2"
+        }
+      },
+      {
+        "match": [
+          "2026-12-03T09:30:00Z",
+          "Escalated - Tier 1",
+          "sso.identity.acme-bank.com",
+          "2026-12-02",
+          "Identity SSO",
+          "02 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0482",
+          "APR-4813",
+          "FAIL-2026-0482"
+        ],
+        "record": {
+          "approvalId": "APR-4813",
+          "affectedService": "Identity SSO",
+          "certificateName": "sso.identity.acme-bank.com",
+          "expiryDate": "2026-12-03T09:30:00Z",
+          "renewalWindow": "02 Dec · 01:00–05:00 UTC",
+          "currentStatus": "Escalated - Tier 1"
+        }
+      },
+      {
+        "match": [
+          "2026-12-05T23:59:00Z",
+          "Pending Approval",
+          "mq.events.acme-bank.internal",
+          "2026-12-04",
+          "Event Broker",
+          "04 Dec · 00:00–04:00 UTC",
+          "CERT-2026-0483",
+          "APR-4814",
+          "FAIL-2026-0483"
+        ],
+        "record": {
+          "approvalId": "APR-4814",
+          "affectedService": "Event Broker",
+          "certificateName": "mq.events.acme-bank.internal",
+          "expiryDate": "2026-12-05T23:59:00Z",
+          "renewalWindow": "04 Dec · 00:00–04:00 UTC",
+          "currentStatus": "Pending Approval"
+        }
+      },
+      {
+        "match": [
+          "2026-12-09T12:00:00Z",
+          "Renewal Scheduled",
+          "edge.cdn.acme-bank.com",
+          "2026-12-07",
+          "Public Edge CDN",
+          "07 Dec · 03:00–07:00 UTC",
+          "CERT-2026-0484",
+          "APR-4815",
+          "FAIL-2026-0484"
+        ],
+        "record": {
+          "approvalId": "APR-4815",
+          "affectedService": "Public Edge CDN",
+          "certificateName": "edge.cdn.acme-bank.com",
+          "expiryDate": "2026-12-09T12:00:00Z",
+          "renewalWindow": "07 Dec · 03:00–07:00 UTC",
+          "currentStatus": "Renewal Scheduled"
+        }
+      },
+      {
+        "match": [
+          "2026-12-18T08:00:00Z",
+          "Renewal Failed",
+          "vpn.gw.emea.acme-bank.internal",
+          "2026-12-16",
+          "Remote Access VPN",
+          "16 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0485",
+          "APR-4816",
+          "FAIL-2026-0485"
+        ],
+        "record": {
+          "approvalId": "APR-4816",
+          "affectedService": "Remote Access VPN",
+          "certificateName": "vpn.gw.emea.acme-bank.internal",
+          "expiryDate": "2026-12-18T08:00:00Z",
+          "renewalWindow": "16 Dec · 02:00–06:00 UTC",
+          "currentStatus": "Renewal Failed"
+        }
+      },
+      {
+        "match": [
+          "2026-12-24T18:45:00Z",
+          "Renewed",
+          "db.vault.acme-bank.internal",
+          "2026-12-22",
+          "Secrets Vault",
+          "22 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0486",
+          "APR-4817",
+          "FAIL-2026-0486"
+        ],
+        "record": {
+          "approvalId": "APR-4817",
+          "affectedService": "Secrets Vault",
+          "certificateName": "db.vault.acme-bank.internal",
+          "expiryDate": "2026-12-24T18:45:00Z",
+          "renewalWindow": "22 Dec · 01:00–05:00 UTC",
+          "currentStatus": "Renewed"
+        }
+      },
+      {
+        "match": [
+          "2027-02-11T10:15:00Z",
+          "Healthy",
+          "partner.api.acme-bank.com",
+          "2027-02-09",
+          "Partner API",
+          "09 Feb · 02:00–06:00 UTC",
+          "CERT-2026-0487",
+          "APR-4818",
+          "FAIL-2026-0487"
+        ],
+        "record": {
+          "approvalId": "APR-4818",
+          "affectedService": "Partner API",
+          "certificateName": "partner.api.acme-bank.com",
+          "expiryDate": "2027-02-11T10:15:00Z",
+          "renewalWindow": "09 Feb · 02:00–06:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-02T07:00:00Z",
+          "Healthy",
+          "internal.registry.acme-bank.internal",
+          "2027-02-28",
+          "Container Registry",
+          "28 Feb · 03:00–07:00 UTC",
+          "CERT-2026-0488",
+          "APR-4819",
+          "FAIL-2026-0488"
+        ],
+        "record": {
+          "approvalId": "APR-4819",
+          "affectedService": "Container Registry",
+          "certificateName": "internal.registry.acme-bank.internal",
+          "expiryDate": "2027-03-02T07:00:00Z",
+          "renewalWindow": "28 Feb · 03:00–07:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-14T06:30:00Z",
+          "Healthy",
+          "ldap.dir.acme-bank.internal",
+          "2027-03-12",
+          "Directory Services",
+          "12 Mar · 02:00–06:00 UTC",
+          "CERT-2026-0489",
+          "APR-4820",
+          "FAIL-2026-0489"
+        ],
+        "record": {
+          "approvalId": "APR-4820",
+          "affectedService": "Directory Services",
+          "certificateName": "ldap.dir.acme-bank.internal",
+          "expiryDate": "2027-03-14T06:30:00Z",
+          "renewalWindow": "12 Mar · 02:00–06:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-28T11:20:00Z",
+          "Healthy",
+          "smtp.relay.acme-bank.com",
+          "2027-03-26",
+          "Mail Relay",
+          "26 Mar · 03:00–07:00 UTC",
+          "CERT-2026-0490",
+          "APR-4821",
+          "FAIL-2026-0490"
+        ],
+        "record": {
+          "approvalId": "APR-4821",
+          "affectedService": "Mail Relay",
+          "certificateName": "smtp.relay.acme-bank.com",
+          "expiryDate": "2027-03-28T11:20:00Z",
+          "renewalWindow": "26 Mar · 03:00–07:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      }
+    ],
+    "types": {
+      "decision": "string",
+      "decidedBy": "string",
+      "comment": "string"
+    }
+  },
+  "ApprovalsService.getApprovalId": {
+    "example": {
+      "approvalId": "Sample Approval Id",
+      "certificateName": "*.payments.acme-bank.internal",
+      "affectedService": "Payments API Gateway",
+      "affectedSystem": "PROD · Payments Cluster, eu-west-1",
+      "expiryDate": "2026-12-01T09:15:00Z",
+      "renewalWindow": "Mon 30 Nov 2026, 22:00–23:30 UTC",
+      "currentStatus": "Pending approval",
+      "escalationTier": "Sample Escalation Tier",
+      "timeToExpiry": "21 h 42 m"
+    },
+    "lookups": [
+      {
+        "match": [
+          "2026-12-02T14:00:00Z",
+          "Escalated - Tier 2",
+          "api.payments.acme-bank.internal",
+          "2026-12-01",
+          "Payments API Gateway",
+          "01 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0481",
+          "APR-4812",
+          "FAIL-2026-0481"
+        ],
+        "record": {
+          "approvalId": "APR-4812",
+          "affectedService": "Payments API Gateway",
+          "certificateName": "api.payments.acme-bank.internal",
+          "expiryDate": "2026-12-02T14:00:00Z",
+          "renewalWindow": "01 Dec · 02:00–06:00 UTC",
+          "currentStatus": "Escalated - Tier 2"
+        }
+      },
+      {
+        "match": [
+          "2026-12-03T09:30:00Z",
+          "Escalated - Tier 1",
+          "sso.identity.acme-bank.com",
+          "2026-12-02",
+          "Identity SSO",
+          "02 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0482",
+          "APR-4813",
+          "FAIL-2026-0482"
+        ],
+        "record": {
+          "approvalId": "APR-4813",
+          "affectedService": "Identity SSO",
+          "certificateName": "sso.identity.acme-bank.com",
+          "expiryDate": "2026-12-03T09:30:00Z",
+          "renewalWindow": "02 Dec · 01:00–05:00 UTC",
+          "currentStatus": "Escalated - Tier 1"
+        }
+      },
+      {
+        "match": [
+          "2026-12-05T23:59:00Z",
+          "Pending Approval",
+          "mq.events.acme-bank.internal",
+          "2026-12-04",
+          "Event Broker",
+          "04 Dec · 00:00–04:00 UTC",
+          "CERT-2026-0483",
+          "APR-4814",
+          "FAIL-2026-0483"
+        ],
+        "record": {
+          "approvalId": "APR-4814",
+          "affectedService": "Event Broker",
+          "certificateName": "mq.events.acme-bank.internal",
+          "expiryDate": "2026-12-05T23:59:00Z",
+          "renewalWindow": "04 Dec · 00:00–04:00 UTC",
+          "currentStatus": "Pending Approval"
+        }
+      },
+      {
+        "match": [
+          "2026-12-09T12:00:00Z",
+          "Renewal Scheduled",
+          "edge.cdn.acme-bank.com",
+          "2026-12-07",
+          "Public Edge CDN",
+          "07 Dec · 03:00–07:00 UTC",
+          "CERT-2026-0484",
+          "APR-4815",
+          "FAIL-2026-0484"
+        ],
+        "record": {
+          "approvalId": "APR-4815",
+          "affectedService": "Public Edge CDN",
+          "certificateName": "edge.cdn.acme-bank.com",
+          "expiryDate": "2026-12-09T12:00:00Z",
+          "renewalWindow": "07 Dec · 03:00–07:00 UTC",
+          "currentStatus": "Renewal Scheduled"
+        }
+      },
+      {
+        "match": [
+          "2026-12-18T08:00:00Z",
+          "Renewal Failed",
+          "vpn.gw.emea.acme-bank.internal",
+          "2026-12-16",
+          "Remote Access VPN",
+          "16 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0485",
+          "APR-4816",
+          "FAIL-2026-0485"
+        ],
+        "record": {
+          "approvalId": "APR-4816",
+          "affectedService": "Remote Access VPN",
+          "certificateName": "vpn.gw.emea.acme-bank.internal",
+          "expiryDate": "2026-12-18T08:00:00Z",
+          "renewalWindow": "16 Dec · 02:00–06:00 UTC",
+          "currentStatus": "Renewal Failed"
+        }
+      },
+      {
+        "match": [
+          "2026-12-24T18:45:00Z",
+          "Renewed",
+          "db.vault.acme-bank.internal",
+          "2026-12-22",
+          "Secrets Vault",
+          "22 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0486",
+          "APR-4817",
+          "FAIL-2026-0486"
+        ],
+        "record": {
+          "approvalId": "APR-4817",
+          "affectedService": "Secrets Vault",
+          "certificateName": "db.vault.acme-bank.internal",
+          "expiryDate": "2026-12-24T18:45:00Z",
+          "renewalWindow": "22 Dec · 01:00–05:00 UTC",
+          "currentStatus": "Renewed"
+        }
+      },
+      {
+        "match": [
+          "2027-02-11T10:15:00Z",
+          "Healthy",
+          "partner.api.acme-bank.com",
+          "2027-02-09",
+          "Partner API",
+          "09 Feb · 02:00–06:00 UTC",
+          "CERT-2026-0487",
+          "APR-4818",
+          "FAIL-2026-0487"
+        ],
+        "record": {
+          "approvalId": "APR-4818",
+          "affectedService": "Partner API",
+          "certificateName": "partner.api.acme-bank.com",
+          "expiryDate": "2027-02-11T10:15:00Z",
+          "renewalWindow": "09 Feb · 02:00–06:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-02T07:00:00Z",
+          "Healthy",
+          "internal.registry.acme-bank.internal",
+          "2027-02-28",
+          "Container Registry",
+          "28 Feb · 03:00–07:00 UTC",
+          "CERT-2026-0488",
+          "APR-4819",
+          "FAIL-2026-0488"
+        ],
+        "record": {
+          "approvalId": "APR-4819",
+          "affectedService": "Container Registry",
+          "certificateName": "internal.registry.acme-bank.internal",
+          "expiryDate": "2027-03-02T07:00:00Z",
+          "renewalWindow": "28 Feb · 03:00–07:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-14T06:30:00Z",
+          "Healthy",
+          "ldap.dir.acme-bank.internal",
+          "2027-03-12",
+          "Directory Services",
+          "12 Mar · 02:00–06:00 UTC",
+          "CERT-2026-0489",
+          "APR-4820",
+          "FAIL-2026-0489"
+        ],
+        "record": {
+          "approvalId": "APR-4820",
+          "affectedService": "Directory Services",
+          "certificateName": "ldap.dir.acme-bank.internal",
+          "expiryDate": "2027-03-14T06:30:00Z",
+          "renewalWindow": "12 Mar · 02:00–06:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-28T11:20:00Z",
+          "Healthy",
+          "smtp.relay.acme-bank.com",
+          "2027-03-26",
+          "Mail Relay",
+          "26 Mar · 03:00–07:00 UTC",
+          "CERT-2026-0490",
+          "APR-4821",
+          "FAIL-2026-0490"
+        ],
+        "record": {
+          "approvalId": "APR-4821",
+          "affectedService": "Mail Relay",
+          "certificateName": "smtp.relay.acme-bank.com",
+          "expiryDate": "2027-03-28T11:20:00Z",
+          "renewalWindow": "26 Mar · 03:00–07:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      }
+    ]
+  },
+  "ApprovalsService.getApprovalIdEscalated": {
+    "example": {
+      "approvalId": "Sample Approval Id",
+      "certificateName": "Sample Certificate Name",
+      "affectedService": "Payments API Gateway",
+      "affectedSystem": "14 dependent services",
+      "expiryDate": "2026-12-03",
+      "renewalWindow": "Sample Renewal Window",
+      "escalationTier": "Sample Escalation Tier",
+      "escalatedAt": "2026-12-03",
+      "timeToExpiry": "Sample Time To Expiry",
+      "currentStatus": "Sample Current Status"
+    },
+    "lookups": [
+      {
+        "match": [
+          "2026-12-02T14:00:00Z",
+          "Escalated - Tier 2",
+          "api.payments.acme-bank.internal",
+          "2026-12-01",
+          "Payments API Gateway",
+          "01 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0481",
+          "APR-4812",
+          "FAIL-2026-0481"
+        ],
+        "record": {
+          "affectedService": "Payments API Gateway",
+          "certificateName": "api.payments.acme-bank.internal",
+          "expiryDate": "2026-12-02T14:00:00Z",
+          "renewalWindow": "01 Dec · 02:00–06:00 UTC",
+          "currentStatus": "Escalated - Tier 2"
+        }
+      },
+      {
+        "match": [
+          "2026-12-03T09:30:00Z",
+          "Escalated - Tier 1",
+          "sso.identity.acme-bank.com",
+          "2026-12-02",
+          "Identity SSO",
+          "02 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0482",
+          "APR-4813",
+          "FAIL-2026-0482"
+        ],
+        "record": {
+          "affectedService": "Identity SSO",
+          "certificateName": "sso.identity.acme-bank.com",
+          "expiryDate": "2026-12-03T09:30:00Z",
+          "renewalWindow": "02 Dec · 01:00–05:00 UTC",
+          "currentStatus": "Escalated - Tier 1"
+        }
+      },
+      {
+        "match": [
+          "2026-12-05T23:59:00Z",
+          "Pending Approval",
+          "mq.events.acme-bank.internal",
+          "2026-12-04",
+          "Event Broker",
+          "04 Dec · 00:00–04:00 UTC",
+          "CERT-2026-0483",
+          "APR-4814",
+          "FAIL-2026-0483"
+        ],
+        "record": {
+          "affectedService": "Event Broker",
+          "certificateName": "mq.events.acme-bank.internal",
+          "expiryDate": "2026-12-05T23:59:00Z",
+          "renewalWindow": "04 Dec · 00:00–04:00 UTC",
+          "currentStatus": "Pending Approval"
+        }
+      },
+      {
+        "match": [
+          "2026-12-09T12:00:00Z",
+          "Renewal Scheduled",
+          "edge.cdn.acme-bank.com",
+          "2026-12-07",
+          "Public Edge CDN",
+          "07 Dec · 03:00–07:00 UTC",
+          "CERT-2026-0484",
+          "APR-4815",
+          "FAIL-2026-0484"
+        ],
+        "record": {
+          "affectedService": "Public Edge CDN",
+          "certificateName": "edge.cdn.acme-bank.com",
+          "expiryDate": "2026-12-09T12:00:00Z",
+          "renewalWindow": "07 Dec · 03:00–07:00 UTC",
+          "currentStatus": "Renewal Scheduled"
+        }
+      },
+      {
+        "match": [
+          "2026-12-18T08:00:00Z",
+          "Renewal Failed",
+          "vpn.gw.emea.acme-bank.internal",
+          "2026-12-16",
+          "Remote Access VPN",
+          "16 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0485",
+          "APR-4816",
+          "FAIL-2026-0485"
+        ],
+        "record": {
+          "affectedService": "Remote Access VPN",
+          "certificateName": "vpn.gw.emea.acme-bank.internal",
+          "expiryDate": "2026-12-18T08:00:00Z",
+          "renewalWindow": "16 Dec · 02:00–06:00 UTC",
+          "currentStatus": "Renewal Failed"
+        }
+      },
+      {
+        "match": [
+          "2026-12-24T18:45:00Z",
+          "Renewed",
+          "db.vault.acme-bank.internal",
+          "2026-12-22",
+          "Secrets Vault",
+          "22 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0486",
+          "APR-4817",
+          "FAIL-2026-0486"
+        ],
+        "record": {
+          "affectedService": "Secrets Vault",
+          "certificateName": "db.vault.acme-bank.internal",
+          "expiryDate": "2026-12-24T18:45:00Z",
+          "renewalWindow": "22 Dec · 01:00–05:00 UTC",
+          "currentStatus": "Renewed"
+        }
+      },
+      {
+        "match": [
+          "2027-02-11T10:15:00Z",
+          "Healthy",
+          "partner.api.acme-bank.com",
+          "2027-02-09",
+          "Partner API",
+          "09 Feb · 02:00–06:00 UTC",
+          "CERT-2026-0487",
+          "APR-4818",
+          "FAIL-2026-0487"
+        ],
+        "record": {
+          "affectedService": "Partner API",
+          "certificateName": "partner.api.acme-bank.com",
+          "expiryDate": "2027-02-11T10:15:00Z",
+          "renewalWindow": "09 Feb · 02:00–06:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-02T07:00:00Z",
+          "Healthy",
+          "internal.registry.acme-bank.internal",
+          "2027-02-28",
+          "Container Registry",
+          "28 Feb · 03:00–07:00 UTC",
+          "CERT-2026-0488",
+          "APR-4819",
+          "FAIL-2026-0488"
+        ],
+        "record": {
+          "affectedService": "Container Registry",
+          "certificateName": "internal.registry.acme-bank.internal",
+          "expiryDate": "2027-03-02T07:00:00Z",
+          "renewalWindow": "28 Feb · 03:00–07:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-14T06:30:00Z",
+          "Healthy",
+          "ldap.dir.acme-bank.internal",
+          "2027-03-12",
+          "Directory Services",
+          "12 Mar · 02:00–06:00 UTC",
+          "CERT-2026-0489",
+          "APR-4820",
+          "FAIL-2026-0489"
+        ],
+        "record": {
+          "affectedService": "Directory Services",
+          "certificateName": "ldap.dir.acme-bank.internal",
+          "expiryDate": "2027-03-14T06:30:00Z",
+          "renewalWindow": "12 Mar · 02:00–06:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-28T11:20:00Z",
+          "Healthy",
+          "smtp.relay.acme-bank.com",
+          "2027-03-26",
+          "Mail Relay",
+          "26 Mar · 03:00–07:00 UTC",
+          "CERT-2026-0490",
+          "APR-4821",
+          "FAIL-2026-0490"
+        ],
+        "record": {
+          "affectedService": "Mail Relay",
+          "certificateName": "smtp.relay.acme-bank.com",
+          "expiryDate": "2027-03-28T11:20:00Z",
+          "renewalWindow": "26 Mar · 03:00–07:00 UTC",
+          "currentStatus": "Healthy"
+        }
+      }
+    ]
+  },
+  "EscalationsService.postTier2Trigger": {
+    "types": {
+      "evaluationTimestamp": "string"
+    }
+  },
+  "EscalationsService.postTier1Trigger": {
+    "types": {
+      "evaluationTimestamp": "string"
+    }
+  },
+  "EscalationsService.getConfig": {
+    "payload": {
+      "tier1ThresholdHours": 72,
+      "tier2ThresholdHours": 24,
+      "lastUpdatedBy": "Sample Last Updated By",
+      "lastUpdatedAt": "2026-12-03"
+    }
+  },
+  "AuditTrailService.post": {
+    "allowed": [
+      "action",
+      "actorType",
+      "actorId",
+      "certificateId",
+      "certificateName",
+      "outcome",
+      "metadata",
+      "timestamp"
+    ],
+    "shown": {},
+    "derived": [],
+    "types": {
+      "action": "string",
+      "actorType": "string",
+      "actorId": "string",
+      "certificateId": "string",
+      "certificateName": "string",
+      "outcome": "string",
+      "metadata": "string",
+      "timestamp": "string"
+    }
+  },
+  "AuditTrailService.get": {
+    "mock": [
+      {
+        "auditId": "AUD-2026-004815",
+        "action": "Escalated - Tier 2",
+        "actorType": "System",
+        "actorId": "Escalation Engine",
+        "certificateName": "payments-api.prod.contoso.com",
+        "approvalId": "APR-2291",
+        "outcome": "Escalated - Tier 2, notified Platform Owner + IT Operations Lead",
+        "timestamp": "2026-11-30"
+      },
+      {
+        "auditId": "AUD-2026-004802",
+        "action": "Approval",
+        "actorType": "Human",
+        "actorId": "Priya Raman",
+        "certificateName": "sso.gateway.contoso.com",
+        "approvalId": "APR-2284",
+        "outcome": "Approved",
+        "timestamp": "2026-11-29"
+      },
+      {
+        "auditId": "AUD-2026-004799",
+        "action": "Rejection",
+        "actorType": "Human",
+        "actorId": "Marcus Dalley",
+        "certificateName": "mq-broker-01.internal.contoso.com",
+        "approvalId": "APR-2279",
+        "outcome": "Rejected — CSR key size below policy",
+        "timestamp": "2026-11-29"
+      },
+      {
+        "auditId": "AUD-2026-004788",
+        "action": "Escalated - Tier 1",
+        "actorType": "System",
+        "actorId": "Escalation Engine",
+        "certificateName": "payments-api.prod.contoso.com",
+        "approvalId": "APR-2291",
+        "outcome": "Escalated - Tier 1, notified Platform Owner",
+        "timestamp": "2026-11-28"
+      },
+      {
+        "auditId": "AUD-2026-004771",
+        "action": "Escalated - Tier 1",
+        "actorType": "System",
+        "actorId": "Escalation Engine",
+        "certificateName": "api-gw.edge.contoso.com",
+        "approvalId": "APR-2268",
+        "outcome": "Escalated - Tier 1, notified Platform Owner",
+        "timestamp": "2026-11-27"
+      },
+      {
+        "auditId": "AUD-2026-004769",
+        "action": "Escalated - Tier 1",
+        "actorType": "System",
+        "actorId": "Renewal Agent",
+        "certificateName": "vpn.contoso.com",
+        "approvalId": "APR-2262",
+        "outcome": "Escalated - Tier 1, approval still Pending",
+        "timestamp": "2026-11-26"
+      },
+      {
+        "auditId": "AUD-2026-004754",
+        "action": "Approval",
+        "actorType": "Human",
+        "actorId": "Priya Raman",
+        "certificateName": "billing-portal.contoso.com",
+        "approvalId": "APR-2255",
+        "outcome": "Approved",
+        "timestamp": "2026-11-26"
+      },
+      {
+        "auditId": "AUD-2026-004741",
+        "action": "Approval",
+        "actorType": "Human",
+        "actorId": "Marcus Dalley",
+        "certificateName": "ldap-dir.contoso.com",
+        "approvalId": "APR-2247",
+        "outcome": "Approved",
+        "timestamp": "2026-11-25"
+      }
+    ],
+    "collectionKey": "data",
+    "siblings": {
+      "total": null,
+      "page": null,
+      "pageSize": null
+    },
+    "mockSiblings": {
+      "total": 8,
+      "page": null,
+      "pageSize": null
+    },
+    "storyFilters": [
+      {
+        "param": "actionType",
+        "values": {
+          "all actions": {
+            "all": true
+          },
+          "escalations only": {
+            "field": "action",
+            "stems": [
+              "escal"
+            ]
+          },
+          "escalation": {
+            "field": "action",
+            "stems": [
+              "escal"
+            ]
+          },
+          "approvals only": {
+            "field": "outcome",
+            "stems": [
+              "approv"
+            ]
+          },
+          "approval": {
+            "field": "outcome",
+            "stems": [
+              "approv"
+            ]
+          },
+          "rejections only": {
+            "field": "action",
+            "stems": [
+              "reject"
+            ]
+          },
+          "rejection": {
+            "field": "action",
+            "stems": [
+              "reject"
+            ]
+          },
+          "automated actions only": {
+            "field": "actorType",
+            "stems": [
+              "system"
+            ]
+          },
+          "system": {
+            "field": "actorType",
+            "stems": [
+              "system"
+            ]
+          },
+          "human actions only": {
+            "field": "actorType",
+            "stems": [
+              "human"
+            ]
+          },
+          "human": {
+            "field": "actorType",
+            "stems": [
+              "human"
+            ]
+          }
+        }
+      }
+    ],
+    "filterParams": [
+      "actionType"
+    ],
+    "queryKeys": [
+      "startDate",
+      "endDate",
+      "actor",
+      "approvalId"
+    ],
+    "listQuery": {
+      "size": "pageSize",
+      "page": "page",
+      "base": 1,
+      "sortBy": "sortBy",
+      "sortOrder": "sortOrder"
+    }
+  },
+  "RenewalsService.postFailuresFailureIdRetry": {
+    "action": {
+      "table": "renewals",
+      "keyField": "failureId",
+      "action": "retry",
+      "allowed": [
+        "requestedBy"
+      ],
+      "answer": [
+        "failureId",
+        "currentStatus",
+        "retriedAt"
+      ],
+      "now": [
+        "retriedAt"
+      ],
+      "actors": [],
+      "status": {
+        "fields": [
+          "currentStatus"
+        ],
+        "choiceField": "requestedBy",
+        "map": {
+          "retry scheduled": "Retry Scheduled",
+          "retry schedule": "Retry Scheduled",
+          "retry schedul": "Retry Scheduled",
+          "retry renewal": "Retry Scheduled"
+        },
+        "fixed": "Retry Scheduled"
+      },
+      "audit": {
+        "table": "audit-trails",
+        "fields": [
+          {
+            "field": "action",
+            "from": "action"
+          },
+          {
+            "field": "actorType",
+            "from": "actorType",
+            "request": null,
+            "actor": "requestedBy"
+          },
+          {
+            "field": "actorId",
+            "from": "actor",
+            "actor": "requestedBy"
+          },
+          {
+            "field": "certificateName",
+            "from": "record"
+          },
+          {
+            "field": "outcome",
+            "from": "outcome"
+          },
+          {
+            "field": "timestamp",
+            "from": "record"
+          }
+        ],
+        "ownId": {
+          "field": "auditId",
+          "template": "AUD-2026-004815"
+        },
+        "actionLabel": "Retry request"
+      },
+      "mirrors": [
+        {
+          "table": "certificates",
+          "field": "status"
+        }
+      ]
+    },
+    "sample": {
+      "failureId": "FAIL-2026-0481",
+      "certificateName": "api-gateway.prod.contoso.com",
+      "affectedService": "Payments API Gateway",
+      "failedStage": "CSR submission to CA",
+      "failureReason": "Sample Failure Reason",
+      "currentStatus": "Failed — awaiting human action",
+      "deploymentStatus": "Not deployed",
+      "rollbackStatus": "Rolled back",
+      "requiredAction": "Remove the unauthorised SAN entry legacy.contoso.com from the CSR and resubmit, or request SAN authorisation from the CA administrator.",
+      "timestamp": "Sample Timestamp"
+    },
+    "lookups": [
+      {
+        "match": [
+          "2026-12-02T14:00:00Z",
+          "Escalated - Tier 2",
+          "api.payments.acme-bank.internal",
+          "2026-12-01",
+          "Payments API Gateway",
+          "01 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0481",
+          "APR-4812",
+          "FAIL-2026-0481"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0481",
+          "affectedService": "Payments API Gateway",
+          "certificateName": "api.payments.acme-bank.internal",
+          "currentStatus": "Escalated - Tier 2"
+        }
+      },
+      {
+        "match": [
+          "2026-12-03T09:30:00Z",
+          "Escalated - Tier 1",
+          "sso.identity.acme-bank.com",
+          "2026-12-02",
+          "Identity SSO",
+          "02 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0482",
+          "APR-4813",
+          "FAIL-2026-0482"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0482",
+          "affectedService": "Identity SSO",
+          "certificateName": "sso.identity.acme-bank.com",
+          "currentStatus": "Escalated - Tier 1"
+        }
+      },
+      {
+        "match": [
+          "2026-12-05T23:59:00Z",
+          "Pending Approval",
+          "mq.events.acme-bank.internal",
+          "2026-12-04",
+          "Event Broker",
+          "04 Dec · 00:00–04:00 UTC",
+          "CERT-2026-0483",
+          "APR-4814",
+          "FAIL-2026-0483"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0483",
+          "affectedService": "Event Broker",
+          "certificateName": "mq.events.acme-bank.internal",
+          "currentStatus": "Pending Approval"
+        }
+      },
+      {
+        "match": [
+          "2026-12-09T12:00:00Z",
+          "Renewal Scheduled",
+          "edge.cdn.acme-bank.com",
+          "2026-12-07",
+          "Public Edge CDN",
+          "07 Dec · 03:00–07:00 UTC",
+          "CERT-2026-0484",
+          "APR-4815",
+          "FAIL-2026-0484"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0484",
+          "affectedService": "Public Edge CDN",
+          "certificateName": "edge.cdn.acme-bank.com",
+          "currentStatus": "Renewal Scheduled"
+        }
+      },
+      {
+        "match": [
+          "2026-12-18T08:00:00Z",
+          "Renewal Failed",
+          "vpn.gw.emea.acme-bank.internal",
+          "2026-12-16",
+          "Remote Access VPN",
+          "16 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0485",
+          "APR-4816",
+          "FAIL-2026-0485"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0485",
+          "affectedService": "Remote Access VPN",
+          "certificateName": "vpn.gw.emea.acme-bank.internal",
+          "currentStatus": "Renewal Failed"
+        }
+      },
+      {
+        "match": [
+          "2026-12-24T18:45:00Z",
+          "Renewed",
+          "db.vault.acme-bank.internal",
+          "2026-12-22",
+          "Secrets Vault",
+          "22 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0486",
+          "APR-4817",
+          "FAIL-2026-0486"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0486",
+          "affectedService": "Secrets Vault",
+          "certificateName": "db.vault.acme-bank.internal",
+          "currentStatus": "Renewed"
+        }
+      },
+      {
+        "match": [
+          "2027-02-11T10:15:00Z",
+          "Healthy",
+          "partner.api.acme-bank.com",
+          "2027-02-09",
+          "Partner API",
+          "09 Feb · 02:00–06:00 UTC",
+          "CERT-2026-0487",
+          "APR-4818",
+          "FAIL-2026-0487"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0487",
+          "affectedService": "Partner API",
+          "certificateName": "partner.api.acme-bank.com",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-02T07:00:00Z",
+          "Healthy",
+          "internal.registry.acme-bank.internal",
+          "2027-02-28",
+          "Container Registry",
+          "28 Feb · 03:00–07:00 UTC",
+          "CERT-2026-0488",
+          "APR-4819",
+          "FAIL-2026-0488"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0488",
+          "affectedService": "Container Registry",
+          "certificateName": "internal.registry.acme-bank.internal",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-14T06:30:00Z",
+          "Healthy",
+          "ldap.dir.acme-bank.internal",
+          "2027-03-12",
+          "Directory Services",
+          "12 Mar · 02:00–06:00 UTC",
+          "CERT-2026-0489",
+          "APR-4820",
+          "FAIL-2026-0489"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0489",
+          "affectedService": "Directory Services",
+          "certificateName": "ldap.dir.acme-bank.internal",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-28T11:20:00Z",
+          "Healthy",
+          "smtp.relay.acme-bank.com",
+          "2027-03-26",
+          "Mail Relay",
+          "26 Mar · 03:00–07:00 UTC",
+          "CERT-2026-0490",
+          "APR-4821",
+          "FAIL-2026-0490"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0490",
+          "affectedService": "Mail Relay",
+          "certificateName": "smtp.relay.acme-bank.com",
+          "currentStatus": "Healthy"
+        }
+      }
+    ],
+    "types": {
+      "requestedBy": "string"
+    }
+  },
+  "RenewalsService.getFailuresFailureId": {
+    "example": {
+      "failureId": "FAIL-2026-0481",
+      "certificateName": "api-gateway.prod.contoso.com",
+      "affectedService": "Payments API Gateway",
+      "failedStage": "CSR submission to CA",
+      "failureReason": "Sample Failure Reason",
+      "currentStatus": "Failed — awaiting human action",
+      "deploymentStatus": "Not deployed",
+      "rollbackStatus": "Rolled back",
+      "requiredAction": "Remove the unauthorised SAN entry legacy.contoso.com from the CSR and resubmit, or request SAN authorisation from the CA administrator.",
+      "timestamp": "Sample Timestamp"
+    },
+    "lookups": [
+      {
+        "match": [
+          "2026-12-02T14:00:00Z",
+          "Escalated - Tier 2",
+          "api.payments.acme-bank.internal",
+          "2026-12-01",
+          "Payments API Gateway",
+          "01 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0481",
+          "APR-4812",
+          "FAIL-2026-0481"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0481",
+          "affectedService": "Payments API Gateway",
+          "certificateName": "api.payments.acme-bank.internal",
+          "currentStatus": "Escalated - Tier 2"
+        }
+      },
+      {
+        "match": [
+          "2026-12-03T09:30:00Z",
+          "Escalated - Tier 1",
+          "sso.identity.acme-bank.com",
+          "2026-12-02",
+          "Identity SSO",
+          "02 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0482",
+          "APR-4813",
+          "FAIL-2026-0482"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0482",
+          "affectedService": "Identity SSO",
+          "certificateName": "sso.identity.acme-bank.com",
+          "currentStatus": "Escalated - Tier 1"
+        }
+      },
+      {
+        "match": [
+          "2026-12-05T23:59:00Z",
+          "Pending Approval",
+          "mq.events.acme-bank.internal",
+          "2026-12-04",
+          "Event Broker",
+          "04 Dec · 00:00–04:00 UTC",
+          "CERT-2026-0483",
+          "APR-4814",
+          "FAIL-2026-0483"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0483",
+          "affectedService": "Event Broker",
+          "certificateName": "mq.events.acme-bank.internal",
+          "currentStatus": "Pending Approval"
+        }
+      },
+      {
+        "match": [
+          "2026-12-09T12:00:00Z",
+          "Renewal Scheduled",
+          "edge.cdn.acme-bank.com",
+          "2026-12-07",
+          "Public Edge CDN",
+          "07 Dec · 03:00–07:00 UTC",
+          "CERT-2026-0484",
+          "APR-4815",
+          "FAIL-2026-0484"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0484",
+          "affectedService": "Public Edge CDN",
+          "certificateName": "edge.cdn.acme-bank.com",
+          "currentStatus": "Renewal Scheduled"
+        }
+      },
+      {
+        "match": [
+          "2026-12-18T08:00:00Z",
+          "Renewal Failed",
+          "vpn.gw.emea.acme-bank.internal",
+          "2026-12-16",
+          "Remote Access VPN",
+          "16 Dec · 02:00–06:00 UTC",
+          "CERT-2026-0485",
+          "APR-4816",
+          "FAIL-2026-0485"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0485",
+          "affectedService": "Remote Access VPN",
+          "certificateName": "vpn.gw.emea.acme-bank.internal",
+          "currentStatus": "Renewal Failed"
+        }
+      },
+      {
+        "match": [
+          "2026-12-24T18:45:00Z",
+          "Renewed",
+          "db.vault.acme-bank.internal",
+          "2026-12-22",
+          "Secrets Vault",
+          "22 Dec · 01:00–05:00 UTC",
+          "CERT-2026-0486",
+          "APR-4817",
+          "FAIL-2026-0486"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0486",
+          "affectedService": "Secrets Vault",
+          "certificateName": "db.vault.acme-bank.internal",
+          "currentStatus": "Renewed"
+        }
+      },
+      {
+        "match": [
+          "2027-02-11T10:15:00Z",
+          "Healthy",
+          "partner.api.acme-bank.com",
+          "2027-02-09",
+          "Partner API",
+          "09 Feb · 02:00–06:00 UTC",
+          "CERT-2026-0487",
+          "APR-4818",
+          "FAIL-2026-0487"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0487",
+          "affectedService": "Partner API",
+          "certificateName": "partner.api.acme-bank.com",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-02T07:00:00Z",
+          "Healthy",
+          "internal.registry.acme-bank.internal",
+          "2027-02-28",
+          "Container Registry",
+          "28 Feb · 03:00–07:00 UTC",
+          "CERT-2026-0488",
+          "APR-4819",
+          "FAIL-2026-0488"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0488",
+          "affectedService": "Container Registry",
+          "certificateName": "internal.registry.acme-bank.internal",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-14T06:30:00Z",
+          "Healthy",
+          "ldap.dir.acme-bank.internal",
+          "2027-03-12",
+          "Directory Services",
+          "12 Mar · 02:00–06:00 UTC",
+          "CERT-2026-0489",
+          "APR-4820",
+          "FAIL-2026-0489"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0489",
+          "affectedService": "Directory Services",
+          "certificateName": "ldap.dir.acme-bank.internal",
+          "currentStatus": "Healthy"
+        }
+      },
+      {
+        "match": [
+          "2027-03-28T11:20:00Z",
+          "Healthy",
+          "smtp.relay.acme-bank.com",
+          "2027-03-26",
+          "Mail Relay",
+          "26 Mar · 03:00–07:00 UTC",
+          "CERT-2026-0490",
+          "APR-4821",
+          "FAIL-2026-0490"
+        ],
+        "record": {
+          "failureId": "FAIL-2026-0490",
+          "affectedService": "Mail Relay",
+          "certificateName": "smtp.relay.acme-bank.com",
+          "currentStatus": "Healthy"
+        }
+      }
+    ]
+  },
+  "UsersService.getMePermissions": {
+    "mock": [
+      {
+        "userId": "Sample User Id",
+        "email": "Sample Email",
+        "role": "Sample Role",
+        "permissions": {
+          "canViewInventory": true,
+          "canViewFailures": true,
+          "canViewApprovals": true,
+          "canApproveReject": true,
+          "canViewAgentHealth": true,
+          "canViewAuditTrail": true,
+          "canConfigureEscalation": true
+        }
+      }
+    ]
+  },
+  "AgentsService.getHealth": {
+    "mock": [
+      {
+        "agentId": "AGT-04",
+        "agentName": "Renewal Agent",
+        "healthStatus": "Error",
+        "lastActivityAt": "2026-11-30T14:06:11",
+        "recentActivity": "CSR submission failed for api-gateway.contoso.com (CERT-2026-0481)",
+        "errorCount": "Sample Error Count"
+      },
+      {
+        "agentId": "AGT-05",
+        "agentName": "Deployment Agent",
+        "healthStatus": "Warning",
+        "lastActivityAt": "2026-11-30T14:28:40",
+        "recentActivity": "Retry 2 of 3 deploying to lb-prod-02",
+        "errorCount": "Sample Error Count"
+      },
+      {
+        "agentId": "AGT-06",
+        "agentName": "Discovery Agent",
+        "healthStatus": "Healthy",
+        "lastActivityAt": "2026-11-30T14:31:52",
+        "recentActivity": "Scanned 4 endpoints, discovered 12 certificates",
+        "errorCount": "Sample Error Count"
+      },
+      {
+        "agentId": "AGT-07",
+        "agentName": "Notification Agent",
+        "healthStatus": "Healthy",
+        "lastActivityAt": "2026-11-30T14:32:04",
+        "recentActivity": "Sent 6 Teams notifications, 2 tier-1 escalations",
+        "errorCount": "Sample Error Count"
+      }
+    ],
+    "collectionKey": "agents",
+    "siblings": {},
+    "mockSiblings": {}
+  },
+  "AgentsService.getActivity": {
+    "mock": [
+      {
+        "activityId": "ACT-0001",
+        "timestamp": "14:32:04",
+        "agentName": "Notification Agent",
+        "event": "Tier-1 escalation sent",
+        "target": "payments-api.contoso.com",
+        "outcome": "Sent"
+      },
+      {
+        "activityId": "ACT-0002",
+        "timestamp": "14:31:52",
+        "agentName": "Discovery Agent",
+        "event": "Inventory scan completed",
+        "target": "Sample Target",
+        "outcome": "Success"
+      },
+      {
+        "activityId": "ACT-0003",
+        "timestamp": "14:28:40",
+        "agentName": "Deployment Agent",
+        "event": "Deployment retry 2/3",
+        "target": "Sample Target",
+        "outcome": "Warning"
+      },
+      {
+        "activityId": "ACT-0004",
+        "timestamp": "14:21:09",
+        "agentName": "Renewal Agent",
+        "event": "Renewal completed",
+        "target": "vpn.contoso.com",
+        "outcome": "Success"
+      },
+      {
+        "activityId": "ACT-0005",
+        "timestamp": "14:06:11",
+        "agentName": "Renewal Agent",
+        "event": "CSR submission failed (CA timeout)",
+        "target": "api-gateway.contoso.com",
+        "outcome": "Error"
+      },
+      {
+        "activityId": "ACT-0006",
+        "timestamp": "13:58:27",
+        "agentName": "Deployment Agent",
+        "event": "Certificate installed",
+        "target": "Sample Target",
+        "outcome": "Success"
+      },
+      {
+        "activityId": "ACT-0007",
+        "timestamp": "13:44:02",
+        "agentName": "Notification Agent",
+        "event": "Pending-approval reminder",
+        "target": "intranet.contoso.com",
+        "outcome": "Sent"
+      },
+      {
+        "activityId": "ACT-0008",
+        "timestamp": "13:30:00",
+        "agentName": "Discovery Agent",
+        "event": "Inventory scan completed",
+        "target": "Sample Target",
+        "outcome": "Success"
+      }
+    ],
+    "collectionKey": "data",
+    "siblings": {
+      "total": null,
+      "page": null,
+      "pageSize": null
+    },
+    "mockSiblings": {
+      "total": 8,
+      "page": null,
+      "pageSize": null
+    },
+    "queryKeys": [
+      "agentName",
+      "outcome"
+    ],
+    "listQuery": {
+      "size": "pageSize",
+      "page": "page",
+      "base": 1
+    }
+  },
+  "CertificatesService.get": {
+    "mock": [
+      {
+        "certificateId": "CERT-2026-0481",
+        "certificateName": "api.payments.acme-bank.internal",
+        "affectedService": "Payments API Gateway",
+        "expiryDate": "2026-12-02T14:00:00Z",
+        "renewalSchedule": "2026-12-01",
+        "renewalWindow": "01 Dec · 02:00–06:00 UTC",
+        "status": "Escalated - Tier 2",
+        "approvalId": "APR-4812",
+        "failureId": "FAIL-2026-0481"
+      },
+      {
+        "certificateId": "CERT-2026-0482",
+        "certificateName": "sso.identity.acme-bank.com",
+        "affectedService": "Identity SSO",
+        "expiryDate": "2026-12-03T09:30:00Z",
+        "renewalSchedule": "2026-12-02",
+        "renewalWindow": "02 Dec · 01:00–05:00 UTC",
+        "status": "Escalated - Tier 1",
+        "approvalId": "APR-4813",
+        "failureId": "FAIL-2026-0482"
+      },
+      {
+        "certificateId": "CERT-2026-0483",
+        "certificateName": "mq.events.acme-bank.internal",
+        "affectedService": "Event Broker",
+        "expiryDate": "2026-12-05T23:59:00Z",
+        "renewalSchedule": "2026-12-04",
+        "renewalWindow": "04 Dec · 00:00–04:00 UTC",
+        "status": "Pending Approval",
+        "approvalId": "APR-4814",
+        "failureId": "FAIL-2026-0483"
+      },
+      {
+        "certificateId": "CERT-2026-0484",
+        "certificateName": "edge.cdn.acme-bank.com",
+        "affectedService": "Public Edge CDN",
+        "expiryDate": "2026-12-09T12:00:00Z",
+        "renewalSchedule": "2026-12-07",
+        "renewalWindow": "07 Dec · 03:00–07:00 UTC",
+        "status": "Renewal Scheduled",
+        "approvalId": "APR-4815",
+        "failureId": "FAIL-2026-0484"
+      },
+      {
+        "certificateId": "CERT-2026-0485",
+        "certificateName": "vpn.gw.emea.acme-bank.internal",
+        "affectedService": "Remote Access VPN",
+        "expiryDate": "2026-12-18T08:00:00Z",
+        "renewalSchedule": "2026-12-16",
+        "renewalWindow": "16 Dec · 02:00–06:00 UTC",
+        "status": "Renewal Failed",
+        "approvalId": "APR-4816",
+        "failureId": "FAIL-2026-0485"
+      },
+      {
+        "certificateId": "CERT-2026-0486",
+        "certificateName": "db.vault.acme-bank.internal",
+        "affectedService": "Secrets Vault",
+        "expiryDate": "2026-12-24T18:45:00Z",
+        "renewalSchedule": "2026-12-22",
+        "renewalWindow": "22 Dec · 01:00–05:00 UTC",
+        "status": "Renewed",
+        "approvalId": "APR-4817",
+        "failureId": "FAIL-2026-0486"
+      },
+      {
+        "certificateId": "CERT-2026-0487",
+        "certificateName": "partner.api.acme-bank.com",
+        "affectedService": "Partner API",
+        "expiryDate": "2027-02-11T10:15:00Z",
+        "renewalSchedule": "2027-02-09",
+        "renewalWindow": "09 Feb · 02:00–06:00 UTC",
+        "status": "Healthy",
+        "approvalId": "APR-4818",
+        "failureId": "FAIL-2026-0487"
+      },
+      {
+        "certificateId": "CERT-2026-0488",
+        "certificateName": "internal.registry.acme-bank.internal",
+        "affectedService": "Container Registry",
+        "expiryDate": "2027-03-02T07:00:00Z",
+        "renewalSchedule": "2027-02-28",
+        "renewalWindow": "28 Feb · 03:00–07:00 UTC",
+        "status": "Healthy",
+        "approvalId": "APR-4819",
+        "failureId": "FAIL-2026-0488"
+      },
+      {
+        "certificateId": "CERT-2026-0489",
+        "certificateName": "ldap.dir.acme-bank.internal",
+        "affectedService": "Directory Services",
+        "expiryDate": "2027-03-14T06:30:00Z",
+        "renewalSchedule": "2027-03-12",
+        "renewalWindow": "12 Mar · 02:00–06:00 UTC",
+        "status": "Healthy",
+        "approvalId": "APR-4820",
+        "failureId": "FAIL-2026-0489"
+      },
+      {
+        "certificateId": "CERT-2026-0490",
+        "certificateName": "smtp.relay.acme-bank.com",
+        "affectedService": "Mail Relay",
+        "expiryDate": "2027-03-28T11:20:00Z",
+        "renewalSchedule": "2027-03-26",
+        "renewalWindow": "26 Mar · 03:00–07:00 UTC",
+        "status": "Healthy",
+        "approvalId": "APR-4821",
+        "failureId": "FAIL-2026-0490"
+      }
+    ],
+    "collectionKey": "data",
+    "siblings": {
+      "total": null,
+      "page": null,
+      "pageSize": null
+    },
+    "mockSiblings": {
+      "total": 10,
+      "page": null,
+      "pageSize": null
+    },
+    "storyFilters": [
+      {
+        "param": "filter",
+        "values": {
+          "all": {
+            "all": true
+          },
+          "expiring in 7 days": {
+            "field": "expiryDate",
+            "span": {
+              "n": 7,
+              "unit": "day",
+              "back": false
+            }
+          },
+          "expiring in 30 days": {
+            "field": "expiryDate",
+            "span": {
+              "n": 30,
+              "unit": "day",
+              "back": false
+            }
+          },
+          "expiring in 90 days": {
+            "field": "expiryDate",
+            "span": {
+              "n": 90,
+              "unit": "day",
+              "back": false
+            }
+          }
+        }
+      }
+    ],
+    "filterParams": [
+      "filter"
+    ],
+    "queryKeys": [],
+    "listQuery": {
+      "size": "pageSize",
+      "page": "page",
+      "base": 1,
+      "sortBy": "sortBy",
+      "sortOrder": "sortOrder"
+    }
+  }
+}

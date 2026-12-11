@@ -1,0 +1,19 @@
+/* agent-studio: generated from the inline styles of HoverToggleLive.tsx; colours are tokens (src/styles/tokens.css). */
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.span {
+  font-size: 14px;
+  user-select: none;
+}

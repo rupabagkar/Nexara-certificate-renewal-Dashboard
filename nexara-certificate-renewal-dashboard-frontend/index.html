@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App</title>
+    <!-- Google Fonts: derived from this project's own Figma typography (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      /* Biennale is a commercial font. DM Sans is the closest open-source match. */
+      /* The fallback chain in generated pages already includes DM Sans. */
+      *, *::before, *::after { box-sizing: border-box; }
+      /* html/body/#root sizing and overflow are owned by src/index.css, not
+         here — this file previously hardcoded its own competing height:100%/
+         overflow:hidden strategy (an app-shell model where only #root scrolls
+         internally), which directly contradicted both index.css's own
+         separate rules for the same selectors (natural document scroll,
+         min-height instead of a fixed height) AND every generated page
+         component's own `min-h-screen` assumption that the whole page (not
+         a fixed-height #root) is the thing that grows and scrolls. Two
+         independent pipeline stages writing conflicting rules for the same
+         selectors produced undefined, cascade-order-dependent behavior —
+         confirmed in practice as clipped/non-scrollable content. Only one
+         of the two should own this; index.css does, so this file no longer
+         duplicates it. */
+      /* Button reset (padding/border/appearance) and @tailwind base are owned
+         by src/index.css, not here. This file previously re-declared @tailwind
+         base and its own @layer base button reset so Vite's PostCSS pipeline
+         would accept an inline @layer block — but Vite processes this inline
+         <style> tag as its own isolated virtual module (a "html-proxy" CSS file,
+         distinct from src/index.css's own module), and invoking the Tailwind
+         PostCSS plugin twice for @tailwind base in the same build (once per
+         module) corrupted Vite's html-proxy module registration — the build
+         would silently crawl only the entry file (reported as "1 modules
+         transformed") and then fail with "[vite:html-inline-proxy] ... No
+         matching HTML proxy module found", specifically on a cold cache (right
+         after npm install). Same class of bug as the height/overflow duplication
+         above: two pipeline stages owning the same rule. Only one should;
+         index.css does, so this file no longer duplicates it. */
+      :root { --page-padding: clamp(12px, 2vw, 32px); }
+      @media (max-width: 768px) { .responsive-row { flex-direction: column !important; } .hide-mobile { display: none !important; } }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

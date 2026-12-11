@@ -1,0 +1,441 @@
+/* agent-studio: generated from the inline styles of DashboardApprovalsPage.tsx; colours are tokens (src/styles/tokens.css). */
+
+.div04ApprovalDetail {
+  background-color: var(--ds-color-gray-50);
+}
+
+.hoverNavigation {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+}
+
+.row {
+  background-color: var(--ds-color-transparent);
+}
+
+.iconTileShield {
+  object-fit: contain;
+  background-color: var(--ds-color-blue-700);
+  border-radius: 6px;
+}
+
+.certificateRenewal {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.certOpsConsole {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.row2 {
+  background-color: var(--ds-color-white);
+  border-radius: 6px;
+}
+
+.iconShield {
+  object-fit: contain;
+}
+
+.certificateInventory {
+  color: var(--ds-color-slate-900);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.row3 {
+  background-color: var(--ds-color-slate-100-2);
+  border-radius: 6px;
+}
+
+.frame {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 999px;
+}
+
+.approvalDetail {
+  color: var(--ds-color-blue-700);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.divider {
+  background-color: var(--ds-color-slate-100);
+}
+
+.avatarPriyaRaman {
+  background-color: var(--ds-color-gray-100-2);
+  border-radius: 14px;
+}
+
+.pr {
+  color: var(--ds-color-orange-600);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 13px;
+}
+
+.priyaRaman {
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.certificateRenewalDashboard {
+  color: var(--ds-color-slate-900);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.row4 {
+  background-color: var(--ds-color-slate-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 999px;
+  height: 31px;
+  color: var(--ds-color-blue-500);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.notifications {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+}
+
+.iconBell {
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.pill3 {
+  background-color: var(--ds-color-gray-100);
+  border-radius: 999px;
+}
+
+.p3 {
+  color: var(--ds-color-red-600);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.row5 {
+  background-color: var(--ds-color-gray-50);
+  border-radius: 6px;
+}
+
+.iconChevronDown {
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.apr4812 {
+  color: var(--ds-color-slate-900);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.approvalApr4812Payments {
+  color: var(--ds-color-slate-900);
+  font-size: 24px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 29px;
+}
+
+.row6 {
+  background-color: var(--ds-color-slate-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 4px;
+}
+
+.row7 {
+  background-color: var(--ds-color-slate-100-2);
+  border: 1px solid var(--ds-color-blue-700);
+  border-radius: 4px;
+}
+
+.dashboardApprovalsApr4812 {
+  color: var(--ds-color-blue-700);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 15px;
+}
+
+.pillPendingApproval {
+  background-color: var(--ds-color-slate-100-4);
+  border-radius: 999px;
+}
+
+.ellipse {
+  background-color: var(--ds-color-blue-500-2);
+  border-radius: 9999px;
+}
+
+.pendingApproval {
+  color: var(--ds-color-blue-500-2);
+  font-size: 12px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.ellipse2 {
+  background-color: var(--ds-color-red-600);
+  border-radius: 9999px;
+}
+
+.acAc9Escalation {
+  background-color: var(--ds-color-gray-100-2);
+  border: 1px solid var(--ds-color-orange-600);
+  border-radius: 6px;
+}
+
+.escalatedTier224 {
+  color: var(--ds-color-orange-600);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.cardApprovalDetails {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 8px;
+  box-shadow: 0px 1px 3px 0px var(--ds-color-slate-900-a8);
+}
+
+.column {
+  background-color: var(--ds-color-gray-50);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+}
+
+.certificateService {
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 14px;
+  letter-spacing: 0.04400000065565109px;
+  text-transform: uppercase;
+}
+
+.row8 {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 4px;
+}
+
+.p21H42M {
+  color: var(--ds-color-orange-600);
+  font-size: 13px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.row9 {
+  border-radius: 999px;
+}
+
+.frame2 {
+  background-color: var(--ds-color-orange-600);
+}
+
+.frame3 {
+  background-color: var(--ds-color-orange-600);
+  border-radius: 999px;
+}
+
+.tier2Escalation {
+  color: var(--ds-color-orange-600);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.frame4 {
+  background-color: var(--ds-color-slate-900);
+  border-radius: 999px;
+}
+
+.frame5 {
+  background-color: var(--ds-color-red-600);
+  border-radius: 999px;
+}
+
+.expiry {
+  color: var(--ds-color-red-600);
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.row10 {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+  height: 58px;
+  color: var(--ds-color-blue-500);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.iconShield2 {
+  left: 13px;
+  width: 14px;
+  height: 14px;
+}
+
+.h221H42M {
+  color: var(--ds-color-orange-600);
+  font-size: 30px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  line-height: 35px;
+}
+
+.decisionNoteOptional {
+  color: var(--ds-color-slate-900);
+  font-size: 11px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  line-height: 14px;
+}
+
+.field {
+  background-color: var(--ds-color-white);
+  border: 1px solid var(--ds-color-slate-100);
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+.hoverButtonApprove {
+  background-color: var(--ds-color-blue-700);
+  border-radius: 6px;
+}
+
+.approve {
+  color: var(--ds-color-white);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.hoverButtonReject {
+  background-color: var(--ds-color-red-600);
+  border-radius: 6px;
+}
+
+.table {
+  width: 100%;
+  min-width: 1086px;
+  table-layout: fixed;
+}
+
+.col {
+  width: 176px;
+}
+
+.col2 {
+  width: 406px;
+}
+
+.col3 {
+  width: 120px;
+}
+
+.col4 {
+  width: 226px;
+}
+
+.col5 {
+  width: 158px;
+}
+
+.th {
+  color: var(--ds-color-slate-900);
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-white);
+}
+
+.th2 {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background-color: var(--ds-color-white);
+}
+
+.span {
+  width: 72%;
+}
+
+.span2 {
+  width: 54%;
+}
+
+.span3 {
+  width: 86%;
+}
+
+.span4 {
+  width: 46%;
+}
+
+.span5 {
+  width: 64%;
+}
+
+.span6 {
+  width: 78%;
+}
+
+.span7 {
+  width: 58%;
+}
+
+.trActive {
+  height: 30px;
+  background-color: var(--ds-color-white);
+}
+
+.tr {
+  height: 30px;
+  background-color: var(--ds-color-slate-50);
+}

@@ -1,0 +1,3383 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "nexara-certificate-renewal-dashboard-backend API",
+    "version": "1.0.0",
+    "description": "16 operations on 15 paths, from the screens and stories of nexara-certificate-renewal-dashboard-frontend.\n\nErrors are returned as JSON with success: false, error and message."
+  },
+  "servers": [
+    {
+      "url": "http://localhost:3000",
+      "description": "Local development server"
+    }
+  ],
+  "paths": {
+    "/api/v1/approvals/{approvalId}/validate-decision": {
+      "post": {
+        "summary": "Submit approval validate decision",
+        "description": "[story]\n\n### Resource Creation\nCreates a new approvals entry with the provided data.\n\n**Validation:**\n- All required fields must be provided\n- Field formats must match schema\n- Unique constraints are enforced\n- Business rules are validated\n\n**Returns:**\n- 201: approvals created successfully\n- 400: Invalid input data\n- 409: Duplicate entry (unique constraint violation)\n- 422: Validation errors\n\n**Side Effects:**\n- Resource is persisted to database\n- Related entities may be updated\n- Notifications may be triggered\n- Audit log entry created",
+        "tags": [
+          "Approvals"
+        ],
+        "operationId": "postApiV1ApprovalsApprovalIdValidateDecision",
+        "parameters": [
+          {
+            "name": "approvalId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the approvalId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Request body for approvals creation. ",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PostApiV1ApprovalsApprovalIdValidateDecisionRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "decisionSource": "example decisionSource",
+                    "decision": "example decision"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "approvals created successfully",
+            "headers": {
+              "Location": {
+                "description": "URI of the created resource",
+                "schema": {
+                  "type": "string",
+                  "format": "uri",
+                  "example": "/api/approvals/abc-123-def-456"
+                }
+              },
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostApiV1ApprovalsApprovalIdValidateDecisionResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Successfully created",
+                    "value": {
+                      "approvalId": "abc-123-def-456",
+                      "valid": "abc-123-def-456",
+                      "rejectionReason": "example rejectionReason",
+                      "decisionSource": "example decisionSource"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/approvals/{approvalId}/validate-decision', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"decisionSource\": \"example decisionSource\",\n    \"decision\": \"example decision\"\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X POST http://localhost:3000/api/v1/approvals/{approvalId}/validate-decision \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"decisionSource\":\"example decisionSource\",\"decision\":\"example decision\"}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/approvals/{approvalId}/validate-decision\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"decisionSource\": \"example decisionSource\",\n        \"decision\": \"example decision\"\n    }\n\nresponse = requests.post(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "All required fields must be provided",
+          "Unique constraints are enforced at database level",
+          "Related entities must exist before creating associations"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/approvals/{approvalId}/decision": {
+      "post": {
+        "summary": "Submit approval decision",
+        "description": "[story]\n\n### Resource Creation\nCreates a new approvals entry with the provided data.\n\n**Validation:**\n- All required fields must be provided\n- Field formats must match schema\n- Unique constraints are enforced\n- Business rules are validated\n\n**Returns:**\n- 201: approvals created successfully\n- 400: Invalid input data\n- 409: Duplicate entry (unique constraint violation)\n- 422: Validation errors\n\n**Side Effects:**\n- Resource is persisted to database\n- Related entities may be updated\n- Notifications may be triggered\n- Audit log entry created\n\n**Associated Screen**: Approval Detail",
+        "tags": [
+          "Approval Detail"
+        ],
+        "operationId": "postApiV1ApprovalsApprovalIdDecision",
+        "parameters": [
+          {
+            "name": "approvalId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the approvalId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Request body for approvals creation. ",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PostApiV1ApprovalsApprovalIdDecisionRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "decision": "example decision",
+                    "approverComment": "example approverComment"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "approvals created successfully",
+            "headers": {
+              "Location": {
+                "description": "URI of the created resource",
+                "schema": {
+                  "type": "string",
+                  "format": "uri",
+                  "example": "/api/approvals/abc-123-def-456"
+                }
+              },
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostApiV1ApprovalsApprovalIdDecisionResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Successfully created",
+                    "value": {
+                      "approvalId": "abc-123-def-456",
+                      "decision": "example decision",
+                      "decidedBy": "abc-123-def-456",
+                      "decidedAt": "abc-123-def-456",
+                      "updatedStatus": "active"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/approvals/{approvalId}/decision', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"decision\": \"example decision\",\n    \"approverComment\": \"example approverComment\"\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X POST http://localhost:3000/api/v1/approvals/{approvalId}/decision \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"decision\":\"example decision\",\"approverComment\":\"example approverComment\"}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/approvals/{approvalId}/decision\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"decision\": \"example decision\",\n        \"approverComment\": \"example approverComment\"\n    }\n\nresponse = requests.post(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "All required fields must be provided",
+          "Unique constraints are enforced at database level",
+          "Related entities must exist before creating associations"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/escalations/tier2/trigger": {
+      "post": {
+        "summary": "Submit escalations tier 2 trigger",
+        "description": "[story]\n\n### Resource Creation\nCreates a new escalations entry with the provided data.\n\n**Validation:**\n- All required fields must be provided\n- Field formats must match schema\n- Unique constraints are enforced\n- Business rules are validated\n\n**Returns:**\n- 201: escalations created successfully\n- 400: Invalid input data\n- 409: Duplicate entry (unique constraint violation)\n- 422: Validation errors\n\n**Side Effects:**\n- Resource is persisted to database\n- Related entities may be updated\n- Notifications may be triggered\n- Audit log entry created",
+        "tags": [
+          "Escalations"
+        ],
+        "operationId": "postApiV1EscalationsTier2Trigger",
+        "requestBody": {
+          "description": "Request body for escalations creation. ",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PostApiV1EscalationsTier2TriggerRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "evaluationTimestamp": "2026-12-03T10:12:07.459Z"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "escalations created successfully",
+            "headers": {
+              "Location": {
+                "description": "URI of the created resource",
+                "schema": {
+                  "type": "string",
+                  "format": "uri",
+                  "example": "/api/escalations/abc-123-def-456"
+                }
+              },
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostApiV1EscalationsTier2TriggerResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Successfully created",
+                    "value": {
+                      "escalationsTriggered": "example escalationsTriggered",
+                      "totalEvaluated": 42,
+                      "totalEscalated": 42
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/escalations/tier2/trigger', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"evaluationTimestamp\": \"2026-12-03T10:12:07.460Z\"\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X POST http://localhost:3000/api/v1/escalations/tier2/trigger \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"evaluationTimestamp\":\"2026-12-03T10:12:07.460Z\"}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/escalations/tier2/trigger\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"evaluationTimestamp\": \"2026-12-03T10:12:07.460Z\"\n    }\n\nresponse = requests.post(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "All required fields must be provided",
+          "Unique constraints are enforced at database level",
+          "Related entities must exist before creating associations"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/audit-trail": {
+      "post": {
+        "summary": "Create audit trail",
+        "description": "[story]\n\n### Resource Creation\nCreates a new audit-trail entry with the provided data.\n\n**Validation:**\n- All required fields must be provided\n- Field formats must match schema\n- Unique constraints are enforced\n- Business rules are validated\n\n**Returns:**\n- 201: audit-trail created successfully\n- 400: Invalid input data\n- 409: Duplicate entry (unique constraint violation)\n- 422: Validation errors\n\n**Side Effects:**\n- Resource is persisted to database\n- Related entities may be updated\n- Notifications may be triggered\n- Audit log entry created\n\n**Associated Screen**: Audit Trail",
+        "tags": [
+          "Audit Trail"
+        ],
+        "operationId": "postApiV1AuditTrail",
+        "requestBody": {
+          "description": "Request body for audit-trail creation. ",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PostApiV1AuditTrailRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "action": "example action",
+                    "actorType": "example actorType",
+                    "actorId": "abc-123-def-456",
+                    "certificateId": "abc-123-def-456",
+                    "certificateName": "John Doe",
+                    "outcome": "example outcome",
+                    "metadata": "example metadata",
+                    "timestamp": "2026-12-03T10:12:07.460Z"
+                  }
+                },
+                "alternative": {
+                  "summary": "Alternative example with different values",
+                  "value": {
+                    "action": "alternative action",
+                    "actorType": "alternative actorType",
+                    "actorId": "xyz-789-uvw-012",
+                    "certificateId": "xyz-789-uvw-012",
+                    "certificateName": "Jane Smith",
+                    "outcome": "alternative outcome",
+                    "metadata": "alternative metadata",
+                    "timestamp": "2026-12-02T10:12:07.460Z"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "audit-trail created successfully",
+            "headers": {
+              "Location": {
+                "description": "URI of the created resource",
+                "schema": {
+                  "type": "string",
+                  "format": "uri",
+                  "example": "/api/audit-trail/abc-123-def-456"
+                }
+              },
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostApiV1AuditTrailResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Successfully created",
+                    "value": {
+                      "auditId": "abc-123-def-456",
+                      "recorded": "example recorded",
+                      "timestamp": "2026-12-03T10:12:07.460Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/audit-trail', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"action\": \"example action\",\n    \"actorType\": \"example actorType\",\n    \"actorId\": \"abc-123-def-456\",\n    \"certificateId\": \"abc-123-def-456\",\n    \"certificateName\": \"John Doe\",\n    \"outcome\": \"example outcome\",\n    \"metadata\": \"example metadata\",\n    \"timestamp\": \"2026-12-03T10:12:07.460Z\"\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X POST http://localhost:3000/api/v1/audit-trail \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"action\":\"example action\",\"actorType\":\"example actorType\",\"actorId\":\"abc-123-def-456\",\"certificateId\":\"abc-123-def-456\",\"certificateName\":\"John Doe\",\"outcome\":\"example outcome\",\"metadata\":\"example metadata\",\"timestamp\":\"2026-12-03T10:12:07.460Z\"}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/audit-trail\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"action\": \"example action\",\n        \"actorType\": \"example actorType\",\n        \"actorId\": \"abc-123-def-456\",\n        \"certificateId\": \"abc-123-def-456\",\n        \"certificateName\": \"John Doe\",\n        \"outcome\": \"example outcome\",\n        \"metadata\": \"example metadata\",\n        \"timestamp\": \"2026-12-03T10:12:07.460Z\"\n    }\n\nresponse = requests.post(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "All required fields must be provided",
+          "Unique constraints are enforced at database level",
+          "Related entities must exist before creating associations"
+        ],
+        "deprecated": false
+      },
+      "get": {
+        "summary": "List audit trail",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of audit-trail items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of audit-trail items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload",
+        "tags": [
+          "AuditTrail"
+        ],
+        "operationId": "getApiV1AuditTrail",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved audit-trail",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1AuditTrailResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "auditId": "abc-123-def-456",
+                      "action": "example action",
+                      "actorType": "example actorType",
+                      "actorId": "abc-123-def-456",
+                      "certificateName": "John Doe",
+                      "approvalId": "abc-123-def-456",
+                      "outcome": "example outcome",
+                      "timestamp": "2026-12-03T10:12:07.463Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/audit-trail', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/audit-trail \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/renewals/failures/{failureId}/retry": {
+      "post": {
+        "summary": "Submit renewals failure retry",
+        "description": "[story]\n\n### Resource Creation\nCreates a new renewals entry with the provided data.\n\n**Validation:**\n- All required fields must be provided\n- Field formats must match schema\n- Unique constraints are enforced\n- Business rules are validated\n\n**Returns:**\n- 201: renewals created successfully\n- 400: Invalid input data\n- 409: Duplicate entry (unique constraint violation)\n- 422: Validation errors\n\n**Side Effects:**\n- Resource is persisted to database\n- Related entities may be updated\n- Notifications may be triggered\n- Audit log entry created\n\n**Associated Screen**: Failure Detail",
+        "tags": [
+          "Failure Detail"
+        ],
+        "operationId": "postApiV1RenewalsFailuresFailureIdRetry",
+        "parameters": [
+          {
+            "name": "failureId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the failureId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Request body for renewals creation. ",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PostApiV1RenewalsFailuresFailureIdRetryRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "requestedBy": "example requestedBy"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "renewals created successfully",
+            "headers": {
+              "Location": {
+                "description": "URI of the created resource",
+                "schema": {
+                  "type": "string",
+                  "format": "uri",
+                  "example": "/api/renewals/abc-123-def-456"
+                }
+              },
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostApiV1RenewalsFailuresFailureIdRetryResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Successfully created",
+                    "value": {
+                      "failureId": "abc-123-def-456",
+                      "currentStatus": "active",
+                      "retriedAt": "2026-12-03T10:12:07.461Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/renewals/failures/{failureId}/retry', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"requestedBy\": \"example requestedBy\"\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X POST http://localhost:3000/api/v1/renewals/failures/{failureId}/retry \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"requestedBy\":\"example requestedBy\"}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/renewals/failures/{failureId}/retry\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"requestedBy\": \"example requestedBy\"\n    }\n\nresponse = requests.post(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "All required fields must be provided",
+          "Unique constraints are enforced at database level",
+          "Related entities must exist before creating associations"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/escalations/tier1/trigger": {
+      "post": {
+        "summary": "Submit escalations tier 1 trigger",
+        "description": "[story]\n\n### Resource Creation\nCreates a new escalations entry with the provided data.\n\n**Validation:**\n- All required fields must be provided\n- Field formats must match schema\n- Unique constraints are enforced\n- Business rules are validated\n\n**Returns:**\n- 201: escalations created successfully\n- 400: Invalid input data\n- 409: Duplicate entry (unique constraint violation)\n- 422: Validation errors\n\n**Side Effects:**\n- Resource is persisted to database\n- Related entities may be updated\n- Notifications may be triggered\n- Audit log entry created",
+        "tags": [
+          "Escalations"
+        ],
+        "operationId": "postApiV1EscalationsTier1Trigger",
+        "requestBody": {
+          "description": "Request body for escalations creation. ",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PostApiV1EscalationsTier1TriggerRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "evaluationTimestamp": "2026-12-03T10:12:07.461Z"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "escalations created successfully",
+            "headers": {
+              "Location": {
+                "description": "URI of the created resource",
+                "schema": {
+                  "type": "string",
+                  "format": "uri",
+                  "example": "/api/escalations/abc-123-def-456"
+                }
+              },
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostApiV1EscalationsTier1TriggerResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Successfully created",
+                    "value": {
+                      "approvalId": "abc-123-def-456",
+                      "certificateName": "John Doe",
+                      "escalatedTo": "example escalatedTo",
+                      "escalationTier": "example escalationTier",
+                      "triggeredAt": "2026-12-03T10:12:07.461Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/escalations/tier1/trigger', {\n  method: 'POST',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"evaluationTimestamp\": \"2026-12-03T10:12:07.461Z\"\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X POST http://localhost:3000/api/v1/escalations/tier1/trigger \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"evaluationTimestamp\":\"2026-12-03T10:12:07.461Z\"}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/escalations/tier1/trigger\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"evaluationTimestamp\": \"2026-12-03T10:12:07.461Z\"\n    }\n\nresponse = requests.post(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "All required fields must be provided",
+          "Unique constraints are enforced at database level",
+          "Related entities must exist before creating associations"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/approvals/{approvalId}/escalated-decision": {
+      "patch": {
+        "summary": "Update approval escalated decision",
+        "description": "[story]\n\n### Resource Update (partial update)\nUpdates an existing approvals with the provided data.\n\n**PATCH Semantics:**\n- Updates only provided fields - partial updates allowed\n- Missing fields retain current values\n\n**Validation:**\n- Resource must exist\n- Only modifiable fields can be updated\n- Updated values must pass validation\n- Concurrent updates are handled with optimistic locking\n\n**Returns:**\n- 200: approvals updated successfully\n- 404: approvals not found\n- 409: Concurrent update conflict\n- 422: Validation errors\n\n**Side Effects:**\n- `updatedAt` timestamp is refreshed\n- Version number incremented\n- Change history recorded\n- Dependent entities may be invalidated",
+        "tags": [
+          "Approvals"
+        ],
+        "operationId": "patchApiV1ApprovalsApprovalIdEscalatedDecision",
+        "parameters": [
+          {
+            "name": "approvalId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the approvalId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Request body for approvals update (partial). ",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PatchApiV1ApprovalsApprovalIdEscalatedDecisionRequest"
+              },
+              "examples": {
+                "default": {
+                  "summary": "Standard request example",
+                  "value": {
+                    "decision": "example decision",
+                    "decidedBy": "abc-123-def-456",
+                    "comment": "example comment"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "approvals updated successfully",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "no-cache"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PatchApiV1ApprovalsApprovalIdEscalatedDecisionResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "approvalId": "abc-123-def-456",
+                      "decision": "example decision",
+                      "decidedBy": "abc-123-def-456",
+                      "decidedAt": "abc-123-def-456",
+                      "updatedStatus": "active"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "409": {
+            "$ref": "#/components/responses/Conflict"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntity"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/approvals/{approvalId}/escalated-decision', {\n  method: 'PATCH',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  },\n  body: JSON.stringify({\n    \"decision\": \"example decision\",\n    \"decidedBy\": \"abc-123-def-456\",\n    \"comment\": \"example comment\"\n  })\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X PATCH http://localhost:3000/api/v1/approvals/{approvalId}/escalated-decision \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\" \\\n  -d '{\"decision\":\"example decision\",\"decidedBy\":\"abc-123-def-456\",\"comment\":\"example comment\"}'"
+          },
+          {
+            "lang": "Python",
+            "source": "import requests\n\nurl = \"http://localhost:3000/api/v1/approvals/{approvalId}/escalated-decision\"\nheaders = {\n    \"Content-Type\": \"application/json\",\n    \"Authorization\": \"Bearer YOUR_JWT_TOKEN\"\n}\ndata = {\n        \"decision\": \"example decision\",\n        \"decidedBy\": \"abc-123-def-456\",\n        \"comment\": \"example comment\"\n    }\n\nresponse = requests.patch(url, json=data, headers=headers)\nprint(response.json())"
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 30,
+          "window": "1 minute",
+          "description": "Write operations are rate-limited to prevent abuse"
+        },
+        "x-business-rules": [
+          "Optimistic locking prevents concurrent update conflicts",
+          "Audit trail records all changes with user and timestamp",
+          "Some fields may be read-only and cannot be updated"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/approvals/{approvalId}": {
+      "get": {
+        "summary": "Get approval",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of approvals items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of approvals items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: Approval Detail",
+        "tags": [
+          "Approval Detail"
+        ],
+        "operationId": "getApiV1ApprovalsApprovalId",
+        "parameters": [
+          {
+            "name": "approvalId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the approvalId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved approvals",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1ApprovalsApprovalIdResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "approvalId": "abc-123-def-456",
+                      "certificateName": "John Doe",
+                      "affectedService": "example affectedService",
+                      "affectedSystem": "example affectedSystem",
+                      "expiryDate": "2026-12-03T10:12:07.463Z",
+                      "renewalWindow": "example renewalWindow",
+                      "currentStatus": "active",
+                      "escalationTier": "example escalationTier",
+                      "timeToExpiry": "example timeToExpiry"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/approvals/{approvalId}', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/approvals/{approvalId} \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/users/me/permissions": {
+      "get": {
+        "summary": "Get users me permissions",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of users items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of users items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: dashboard",
+        "tags": [
+          "dashboard"
+        ],
+        "operationId": "getApiV1UsersMePermissions",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "Filter by status",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "active",
+                "inactive",
+                "pending",
+                "completed",
+                "cancelled"
+              ],
+              "example": "active"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved users",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1UsersMePermissionsResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "userId": "abc-123-def-456",
+                      "email": "user@example.com",
+                      "role": "example role",
+                      "permissions": "example permissions"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/users/me/permissions', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/users/me/permissions \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/renewals/failures/{failureId}": {
+      "get": {
+        "summary": "Get renewals failure",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of renewals items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of renewals items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: Failure Detail",
+        "tags": [
+          "Failure Detail"
+        ],
+        "operationId": "getApiV1RenewalsFailuresFailureId",
+        "parameters": [
+          {
+            "name": "failureId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the failureId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved renewals",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1RenewalsFailuresFailureIdResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "failureId": "abc-123-def-456",
+                      "certificateName": "John Doe",
+                      "affectedService": "example affectedService",
+                      "failedStage": "example failedStage",
+                      "failureReason": "example failureReason",
+                      "currentStatus": "active",
+                      "deploymentStatus": "active",
+                      "rollbackStatus": "active",
+                      "requiredAction": "example requiredAction",
+                      "timestamp": "2026-12-03T10:12:07.463Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/renewals/failures/{failureId}', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/renewals/failures/{failureId} \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/agents/health": {
+      "get": {
+        "summary": "Get agents health",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of agents items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of agents items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: Agent Health & Activity",
+        "tags": [
+          "Agent Health & Activity"
+        ],
+        "operationId": "getApiV1AgentsHealth",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved agents",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1AgentsHealthResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "agentId": "abc-123-def-456",
+                      "agentName": "John Doe",
+                      "healthStatus": "active",
+                      "lastActivityAt": "2026-12-03T10:12:07.463Z",
+                      "recentActivity": "example recentActivity",
+                      "errorCount": 42
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/agents/health', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/agents/health \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/agents/activity": {
+      "get": {
+        "summary": "Get agents activity",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of agents items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of agents items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: Agent Health & Activity",
+        "tags": [
+          "Agent Health & Activity"
+        ],
+        "operationId": "getApiV1AgentsActivity",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved agents",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1AgentsActivityResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "activityId": "abc-123-def-456",
+                      "timestamp": "2026-12-03T10:12:07.463Z",
+                      "agentName": "John Doe",
+                      "event": "example event",
+                      "target": "example target",
+                      "outcome": "example outcome"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/agents/activity', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/agents/activity \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/escalations/config": {
+      "get": {
+        "summary": "Get escalations config",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of escalations items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of escalations items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload",
+        "tags": [
+          "Escalations"
+        ],
+        "operationId": "getApiV1EscalationsConfig",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved escalations",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1EscalationsConfigResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "tier1ThresholdHours": "example tier1ThresholdHours",
+                      "tier2ThresholdHours": "example tier2ThresholdHours",
+                      "lastUpdatedBy": "example lastUpdatedBy",
+                      "lastUpdatedAt": "2026-12-03T10:12:07.464Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/escalations/config', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/escalations/config \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/certificates": {
+      "get": {
+        "summary": "List certificates",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of certificates items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of certificates items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: Certificate Inventory",
+        "tags": [
+          "Certificate Inventory"
+        ],
+        "operationId": "getApiV1Certificates",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/PageParam"
+          },
+          {
+            "$ref": "#/components/parameters/PageSizeParam"
+          },
+          {
+            "$ref": "#/components/parameters/SortParam"
+          },
+          {
+            "$ref": "#/components/parameters/SearchParam"
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved certificates",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1CertificatesResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "certificateId": "abc-123-def-456",
+                      "certificateName": "John Doe",
+                      "affectedService": "example affectedService",
+                      "expiryDate": "2026-12-03T10:12:07.464Z",
+                      "renewalSchedule": "example renewalSchedule",
+                      "renewalWindow": "example renewalWindow",
+                      "status": "active",
+                      "approvalId": "abc-123-def-456",
+                      "failureId": "abc-123-def-456"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/certificates', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/certificates \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    },
+    "/api/v1/approvals/{approvalId}/escalated": {
+      "get": {
+        "summary": "Get approval escalated",
+        "description": "[story]\n\n### List Retrieval\nRetrieves a paginated list of approvals items with optional filtering and sorting.\n\n**Query Parameters:**\n- `page`: Page number (default: 1)\n- `pageSize`: Items per page (default: 20, max: 100)\n- `sort`: Sort field and direction (e.g., `createdAt:desc`)\n- `search`: Search query to filter results\n- Filter by specific fields (e.g., `status=active`)\n\n**Response includes:**\n- Array of approvals items\n- Pagination metadata (total pages, current page, etc.)\n- HATEOAS links for navigation\n\n**Performance:**\n- Results are cached for 5 minutes\n- Use ETags for conditional requests\n- Maximum page size is 100 to prevent server overload\n\n**Associated Screen**: Escalated Approval Card",
+        "tags": [
+          "Escalated Approval Card"
+        ],
+        "operationId": "getApiV1ApprovalsApprovalIdEscalated",
+        "parameters": [
+          {
+            "name": "approvalId",
+            "in": "path",
+            "required": true,
+            "description": "Unique identifier for the approvalId",
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "example": "abc-123-def-456"
+            }
+          },
+          {
+            "name": "startDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created after this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-01-01"
+            }
+          },
+          {
+            "name": "endDate",
+            "in": "query",
+            "required": false,
+            "description": "Filter results created before this date",
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "example": "2024-12-31"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successfully retrieved approvals",
+            "headers": {
+              "X-Request-Id": {
+                "description": "Unique request identifier for tracking",
+                "schema": {
+                  "type": "string",
+                  "example": "req_1a2b3c4d5e6f"
+                }
+              },
+              "ETag": {
+                "description": "Entity tag for cache validation",
+                "schema": {
+                  "type": "string",
+                  "example": "\"abc123def456\""
+                }
+              },
+              "Cache-Control": {
+                "description": "Caching directives",
+                "schema": {
+                  "type": "string",
+                  "example": "public, max-age=300"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetApiV1ApprovalsApprovalIdEscalatedResponse"
+                },
+                "examples": {
+                  "success": {
+                    "summary": "Success example",
+                    "value": {
+                      "approvalId": "abc-123-def-456",
+                      "certificateName": "John Doe",
+                      "affectedService": "example affectedService",
+                      "affectedSystem": "example affectedSystem",
+                      "expiryDate": "2026-12-03T10:12:07.464Z",
+                      "renewalWindow": "example renewalWindow",
+                      "escalationTier": "example escalationTier",
+                      "escalatedAt": "2026-12-03T10:12:07.464Z",
+                      "timeToExpiry": "example timeToExpiry",
+                      "currentStatus": "active"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/InternalServerError"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
+          }
+        },
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "x-code-samples": [
+          {
+            "lang": "JavaScript",
+            "source": "// Using Fetch API\nconst response = await fetch('http://localhost:3000/api/v1/approvals/{approvalId}/escalated', {\n  method: 'GET',\n  headers: {\n    'Content-Type': 'application/json',\n    'Authorization': 'Bearer YOUR_JWT_TOKEN'\n  }\n});\n\nconst data = await response.json();\nconsole.log(data);"
+          },
+          {
+            "lang": "Shell",
+            "source": "curl -X GET http://localhost:3000/api/v1/approvals/{approvalId}/escalated \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+          }
+        ],
+        "x-rate-limit": {
+          "limit": 100,
+          "window": "1 minute",
+          "description": "Read operations have higher rate limits"
+        },
+        "x-business-rules": [
+          "Results are paginated with default page size of 20",
+          "Maximum page size is 100 to prevent server overload",
+          "Search queries are case-insensitive",
+          "Results are cached for 5 minutes"
+        ],
+        "deprecated": false
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "PostApiV1ApprovalsApprovalIdValidateDecisionRequest": {
+        "type": "object",
+        "properties": {
+          "decisionSource": {
+            "type": "string",
+            "description": "decisionSource field",
+            "example": "example value"
+          },
+          "decision": {
+            "type": "string",
+            "description": "decision field",
+            "example": "example value"
+          },
+          "approvercomment": {
+            "type": "string"
+          },
+          "currentstatus": {
+            "type": "string"
+          },
+          "escalationtier": {
+            "type": "string"
+          },
+          "timetoexpiry": {
+            "type": "string"
+          },
+          "permissions": {
+            "type": "string"
+          },
+          "healthstatus": {
+            "type": "string"
+          }
+        }
+      },
+      "PostApiV1ApprovalsApprovalIdValidateDecisionResponse": {
+        "type": "object",
+        "properties": {
+          "approvalId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "valid": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "rejectionReason": {
+            "type": "string",
+            "description": "rejectionReason field",
+            "example": "example value"
+          },
+          "decisionSource": {
+            "type": "string",
+            "description": "decisionSource field",
+            "example": "example value"
+          }
+        }
+      },
+      "PostApiV1ApprovalsApprovalIdDecisionRequest": {
+        "type": "object",
+        "properties": {
+          "decision": {
+            "type": "string",
+            "description": "decision field",
+            "example": "example value"
+          },
+          "approverComment": {
+            "type": "string",
+            "description": "approverComment field",
+            "example": "example value"
+          }
+        }
+      },
+      "PostApiV1ApprovalsApprovalIdDecisionResponse": {
+        "type": "object",
+        "properties": {
+          "approvalId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "decision": {
+            "type": "string",
+            "description": "decision field",
+            "example": "example value"
+          },
+          "decidedBy": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "decidedAt": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "updatedStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          }
+        }
+      },
+      "PostApiV1EscalationsTier2TriggerRequest": {
+        "type": "object",
+        "properties": {
+          "evaluationTimestamp": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.459Z"
+          }
+        }
+      },
+      "PostApiV1EscalationsTier2TriggerResponse": {
+        "type": "object",
+        "properties": {
+          "escalationsTriggered": {
+            "type": "string",
+            "description": "escalationsTriggered field",
+            "example": "example value"
+          },
+          "totalEvaluated": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          },
+          "totalEscalated": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          }
+        }
+      },
+      "PostApiV1AuditTrailRequest": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "description": "action field",
+            "example": "example value"
+          },
+          "actorType": {
+            "type": "string",
+            "description": "actorType field",
+            "example": "example value"
+          },
+          "actorId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "certificateId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "certificateName": {
+            "type": "string",
+            "description": "certificateName of the entity",
+            "example": "John Doe"
+          },
+          "outcome": {
+            "type": "string",
+            "description": "outcome field",
+            "example": "example value"
+          },
+          "metadata": {
+            "type": "string",
+            "description": "metadata field",
+            "example": "example value"
+          },
+          "timestamp": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.460Z"
+          }
+        }
+      },
+      "PostApiV1AuditTrailResponse": {
+        "type": "object",
+        "properties": {
+          "auditId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "recorded": {
+            "type": "string",
+            "description": "recorded field",
+            "example": "example value"
+          },
+          "timestamp": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.460Z"
+          }
+        }
+      },
+      "PostApiV1RenewalsFailuresFailureIdRetryRequest": {
+        "type": "object",
+        "properties": {
+          "requestedBy": {
+            "type": "string",
+            "description": "requestedBy field",
+            "example": "example value"
+          }
+        }
+      },
+      "PostApiV1RenewalsFailuresFailureIdRetryResponse": {
+        "type": "object",
+        "properties": {
+          "failureId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "currentStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "retriedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.460Z"
+          }
+        }
+      },
+      "PostApiV1EscalationsTier1TriggerRequest": {
+        "type": "object",
+        "properties": {
+          "evaluationTimestamp": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.461Z"
+          }
+        }
+      },
+      "PostApiV1EscalationsTier1TriggerResponse": {
+        "type": "object",
+        "properties": {
+          "approvalId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "certificateName": {
+            "type": "string",
+            "description": "certificateName of the entity",
+            "example": "John Doe"
+          },
+          "escalatedTo": {
+            "type": "string",
+            "description": "escalatedTo field",
+            "example": "example value"
+          },
+          "escalationTier": {
+            "type": "string",
+            "description": "escalationTier field",
+            "example": "example value"
+          },
+          "triggeredAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.461Z"
+          }
+        }
+      },
+      "PatchApiV1ApprovalsApprovalIdEscalatedDecisionRequest": {
+        "type": "object",
+        "properties": {
+          "decision": {
+            "type": "string",
+            "description": "decision field",
+            "example": "example value"
+          },
+          "decidedBy": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "comment": {
+            "type": "string",
+            "description": "comment field",
+            "example": "example value"
+          }
+        }
+      },
+      "PatchApiV1ApprovalsApprovalIdEscalatedDecisionResponse": {
+        "type": "object",
+        "properties": {
+          "approvalId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "decision": {
+            "type": "string",
+            "description": "decision field",
+            "example": "example value"
+          },
+          "decidedBy": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "decidedAt": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "updatedStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          }
+        }
+      },
+      "GetApiV1ApprovalsApprovalIdResponse": {
+        "type": "object",
+        "properties": {
+          "approvalId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "certificateName": {
+            "type": "string",
+            "description": "certificateName of the entity",
+            "example": "John Doe"
+          },
+          "affectedService": {
+            "type": "string",
+            "description": "affectedService field",
+            "example": "example value"
+          },
+          "affectedSystem": {
+            "type": "string",
+            "description": "affectedSystem field",
+            "example": "example value"
+          },
+          "expiryDate": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.462Z"
+          },
+          "renewalWindow": {
+            "type": "string",
+            "description": "renewalWindow field",
+            "example": "example value"
+          },
+          "currentStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "escalationTier": {
+            "type": "string",
+            "description": "escalationTier field",
+            "example": "example value"
+          },
+          "timeToExpiry": {
+            "type": "string",
+            "description": "timeToExpiry field",
+            "example": "example value"
+          }
+        }
+      },
+      "GetApiV1UsersMePermissionsResponse": {
+        "type": "object",
+        "properties": {
+          "userId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "email": {
+            "type": "string",
+            "description": "User email address",
+            "format": "email",
+            "example": "user@example.com"
+          },
+          "role": {
+            "type": "string",
+            "description": "role field",
+            "example": "example value"
+          },
+          "permissions": {
+            "canViewInventory": "boolean",
+            "canViewFailures": "boolean",
+            "canViewApprovals": "boolean",
+            "canApproveReject": "boolean",
+            "canViewAgentHealth": "boolean",
+            "canViewAuditTrail": "boolean",
+            "canConfigureEscalation": "boolean"
+          }
+        },
+        "required": [
+          "email"
+        ]
+      },
+      "GetApiV1RenewalsFailuresFailureIdResponse": {
+        "type": "object",
+        "properties": {
+          "failureId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "certificateName": {
+            "type": "string",
+            "description": "certificateName of the entity",
+            "example": "John Doe"
+          },
+          "affectedService": {
+            "type": "string",
+            "description": "affectedService field",
+            "example": "example value"
+          },
+          "failedStage": {
+            "type": "string",
+            "description": "failedStage field",
+            "example": "example value"
+          },
+          "failureReason": {
+            "type": "string",
+            "description": "failureReason field",
+            "example": "example value"
+          },
+          "currentStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "deploymentStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "rollbackStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "requiredAction": {
+            "type": "string",
+            "description": "requiredAction field",
+            "example": "example value"
+          },
+          "timestamp": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.463Z"
+          }
+        }
+      },
+      "GetApiV1AgentsHealthResponse": {
+        "type": "object",
+        "properties": {
+          "agentId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "agentName": {
+            "type": "string",
+            "description": "agentName of the entity",
+            "example": "John Doe"
+          },
+          "healthStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "lastActivityAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.463Z"
+          },
+          "recentActivity": {
+            "type": "string",
+            "description": "recentActivity field",
+            "example": "example value"
+          },
+          "errorCount": {
+            "type": "number",
+            "description": "Count or quantity",
+            "example": 42
+          }
+        }
+      },
+      "GetApiV1AgentsActivityResponse": {
+        "type": "object",
+        "properties": {
+          "activityId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "timestamp": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.463Z"
+          },
+          "agentName": {
+            "type": "string",
+            "description": "agentName of the entity",
+            "example": "John Doe"
+          },
+          "event": {
+            "type": "string",
+            "description": "event field",
+            "example": "example value"
+          },
+          "target": {
+            "type": "string",
+            "description": "target field",
+            "example": "example value"
+          },
+          "outcome": {
+            "type": "string",
+            "description": "outcome field",
+            "example": "example value"
+          }
+        }
+      },
+      "GetApiV1AuditTrailResponse": {
+        "type": "object",
+        "properties": {
+          "auditId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "action": {
+            "type": "string",
+            "description": "action field",
+            "example": "example value"
+          },
+          "actorType": {
+            "type": "string",
+            "description": "actorType field",
+            "example": "example value"
+          },
+          "actorId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "certificateName": {
+            "type": "string",
+            "description": "certificateName of the entity",
+            "example": "John Doe"
+          },
+          "approvalId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "outcome": {
+            "type": "string",
+            "description": "outcome field",
+            "example": "example value"
+          },
+          "timestamp": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.463Z"
+          }
+        }
+      },
+      "GetApiV1EscalationsConfigResponse": {
+        "type": "object",
+        "properties": {
+          "tier1ThresholdHours": {
+            "type": "string",
+            "description": "tier1ThresholdHours field",
+            "example": "example value"
+          },
+          "tier2ThresholdHours": {
+            "type": "string",
+            "description": "tier2ThresholdHours field",
+            "example": "example value"
+          },
+          "lastUpdatedBy": {
+            "type": "string",
+            "description": "lastUpdatedBy field",
+            "example": "example value"
+          },
+          "lastUpdatedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.463Z"
+          }
+        }
+      },
+      "GetApiV1CertificatesResponse": {
+        "type": "object",
+        "properties": {
+          "certificateId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "certificateName": {
+            "type": "string",
+            "description": "certificateName of the entity",
+            "example": "John Doe"
+          },
+          "affectedService": {
+            "type": "string",
+            "description": "affectedService field",
+            "example": "example value"
+          },
+          "expiryDate": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.464Z"
+          },
+          "renewalSchedule": {
+            "type": "string",
+            "description": "renewalSchedule field",
+            "example": "example value"
+          },
+          "renewalWindow": {
+            "type": "string",
+            "description": "renewalWindow field",
+            "example": "example value"
+          },
+          "status": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          },
+          "approvalId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "failureId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          }
+        }
+      },
+      "GetApiV1ApprovalsApprovalIdEscalatedResponse": {
+        "type": "object",
+        "properties": {
+          "approvalId": {
+            "type": "string",
+            "description": "Unique identifier for the resource",
+            "example": "abc-123-def"
+          },
+          "certificateName": {
+            "type": "string",
+            "description": "certificateName of the entity",
+            "example": "John Doe"
+          },
+          "affectedService": {
+            "type": "string",
+            "description": "affectedService field",
+            "example": "example value"
+          },
+          "affectedSystem": {
+            "type": "string",
+            "description": "affectedSystem field",
+            "example": "example value"
+          },
+          "expiryDate": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.464Z"
+          },
+          "renewalWindow": {
+            "type": "string",
+            "description": "renewalWindow field",
+            "example": "example value"
+          },
+          "escalationTier": {
+            "type": "string",
+            "description": "escalationTier field",
+            "example": "example value"
+          },
+          "escalatedAt": {
+            "type": "string",
+            "description": "Date/time value",
+            "format": "date-time",
+            "example": "2026-12-03T10:12:07.464Z"
+          },
+          "timeToExpiry": {
+            "type": "string",
+            "description": "timeToExpiry field",
+            "example": "example value"
+          },
+          "currentStatus": {
+            "type": "string",
+            "description": "Status indicator",
+            "example": "active"
+          }
+        }
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "required": [
+          "error",
+          "code",
+          "timestamp"
+        ],
+        "properties": {
+          "error": {
+            "type": "string",
+            "description": "Human-readable error message",
+            "example": "Invalid request data"
+          },
+          "code": {
+            "type": "string",
+            "description": "Machine-readable error code for programmatic handling",
+            "example": "VALIDATION_ERROR",
+            "enum": [
+              "VALIDATION_ERROR",
+              "AUTHENTICATION_REQUIRED",
+              "AUTHORIZATION_FAILED",
+              "RESOURCE_NOT_FOUND",
+              "DUPLICATE_ENTRY",
+              "RATE_LIMIT_EXCEEDED",
+              "INTERNAL_SERVER_ERROR",
+              "SERVICE_UNAVAILABLE"
+            ]
+          },
+          "timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "description": "ISO 8601 timestamp when error occurred",
+            "example": "2024-01-01T12:00:00.000Z"
+          },
+          "details": {
+            "type": "object",
+            "description": "Additional error context and field-specific validation errors",
+            "additionalProperties": true,
+            "example": {
+              "email": "Invalid email format",
+              "password": "Must be at least 8 characters"
+            }
+          },
+          "requestId": {
+            "type": "string",
+            "description": "Unique request identifier for tracking and debugging",
+            "example": "req_1a2b3c4d5e6f"
+          },
+          "path": {
+            "type": "string",
+            "description": "API endpoint path where error occurred",
+            "example": "/api/auth/login"
+          }
+        }
+      },
+      "ValidationErrorResponse": {
+        "type": "object",
+        "required": [
+          "error",
+          "code",
+          "validationErrors"
+        ],
+        "properties": {
+          "error": {
+            "type": "string",
+            "description": "Error message",
+            "example": "Validation failed for one or more fields"
+          },
+          "code": {
+            "type": "string",
+            "description": "Error code",
+            "example": "VALIDATION_ERROR"
+          },
+          "validationErrors": {
+            "type": "array",
+            "description": "List of field validation errors",
+            "items": {
+              "type": "object",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "description": "Field name that failed validation",
+                  "example": "email"
+                },
+                "message": {
+                  "type": "string",
+                  "description": "Validation error message",
+                  "example": "Email must be a valid email address"
+                },
+                "rule": {
+                  "type": "string",
+                  "description": "Validation rule that failed",
+                  "example": "email"
+                },
+                "value": {
+                  "type": "string",
+                  "description": "The value that failed validation",
+                  "example": "invalid-email"
+                }
+              }
+            }
+          },
+          "timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "example": "2024-01-01T12:00:00.000Z"
+          }
+        }
+      },
+      "PaginationMeta": {
+        "type": "object",
+        "description": "Pagination metadata for list responses",
+        "properties": {
+          "page": {
+            "type": "number",
+            "description": "Current page number (1-indexed)",
+            "example": 1,
+            "minimum": 1
+          },
+          "pageSize": {
+            "type": "number",
+            "description": "Number of items per page",
+            "example": 20,
+            "minimum": 1,
+            "maximum": 100
+          },
+          "totalPages": {
+            "type": "number",
+            "description": "Total number of pages available",
+            "example": 5
+          },
+          "totalItems": {
+            "type": "number",
+            "description": "Total number of items across all pages",
+            "example": 97
+          },
+          "hasNextPage": {
+            "type": "boolean",
+            "description": "Whether there is a next page available",
+            "example": true
+          },
+          "hasPreviousPage": {
+            "type": "boolean",
+            "description": "Whether there is a previous page available",
+            "example": false
+          },
+          "links": {
+            "type": "object",
+            "description": "HATEOAS links for pagination navigation",
+            "properties": {
+              "self": {
+                "type": "string",
+                "format": "uri",
+                "example": "/api/users?page=1&pageSize=20"
+              },
+              "first": {
+                "type": "string",
+                "format": "uri",
+                "example": "/api/users?page=1&pageSize=20"
+              },
+              "last": {
+                "type": "string",
+                "format": "uri",
+                "example": "/api/users?page=5&pageSize=20"
+              },
+              "next": {
+                "type": "string",
+                "format": "uri",
+                "example": "/api/users?page=2&pageSize=20"
+              },
+              "prev": {
+                "type": "string",
+                "format": "uri",
+                "nullable": true,
+                "example": null
+              }
+            }
+          }
+        }
+      }
+    },
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "description": "\nJWT token for authentication. \n\n**How to obtain:**\n1. Call POST /api/auth/login with valid credentials\n2. Extract the `token` from the response\n3. Include in subsequent requests: `Authorization: Bearer <token>`\n\n**Token expiration:**\n- Access tokens expire after 1 hour\n- Use POST /api/auth/refresh to obtain a new token\n\n**Token format:**\n```\neyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIxMjM0NTY3ODkwIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c\n```\n"
+      },
+      "apiKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-API-Key",
+        "description": "API key for machine-to-machine authentication. Contact support to obtain an API key."
+      }
+    },
+    "responses": {
+      "BadRequest": {
+        "description": "Bad Request - Invalid input data or malformed request",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "examples": {
+              "validationError": {
+                "summary": "Validation error example",
+                "value": {
+                  "error": "Invalid request data",
+                  "code": "VALIDATION_ERROR",
+                  "timestamp": "2024-01-01T12:00:00.000Z",
+                  "details": {
+                    "email": "Invalid email format",
+                    "password": "Must be at least 8 characters"
+                  },
+                  "requestId": "req_1a2b3c4d5e6f",
+                  "path": "/api/auth/register"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Unauthorized": {
+        "description": "Unauthorized - Authentication required or token expired",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "examples": {
+              "missingToken": {
+                "summary": "Missing authentication token",
+                "value": {
+                  "error": "Authentication required",
+                  "code": "AUTHENTICATION_REQUIRED",
+                  "timestamp": "2024-01-01T12:00:00.000Z",
+                  "requestId": "req_2b3c4d5e6f7g"
+                }
+              },
+              "expiredToken": {
+                "summary": "Expired token",
+                "value": {
+                  "error": "Token has expired",
+                  "code": "TOKEN_EXPIRED",
+                  "timestamp": "2024-01-01T12:00:00.000Z",
+                  "requestId": "req_3c4d5e6f7g8h"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Forbidden": {
+        "description": "Forbidden - Insufficient permissions to access this resource",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "You do not have permission to perform this action",
+              "code": "AUTHORIZATION_FAILED",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "requestId": "req_4d5e6f7g8h9i"
+            }
+          }
+        }
+      },
+      "NotFound": {
+        "description": "Not Found - The requested resource does not exist",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "Resource not found",
+              "code": "RESOURCE_NOT_FOUND",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "path": "/api/users/999",
+              "requestId": "req_5e6f7g8h9i0j"
+            }
+          }
+        }
+      },
+      "Conflict": {
+        "description": "Conflict - Resource already exists or conflicting operation",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "A user with this email already exists",
+              "code": "DUPLICATE_ENTRY",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "details": {
+                "field": "email",
+                "value": "user@example.com"
+              },
+              "requestId": "req_6f7g8h9i0j1k"
+            }
+          }
+        }
+      },
+      "UnprocessableEntity": {
+        "description": "Unprocessable Entity - Validation failed for one or more fields",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ValidationErrorResponse"
+            }
+          }
+        }
+      },
+      "TooManyRequests": {
+        "description": "Too Many Requests - Rate limit exceeded",
+        "headers": {
+          "X-RateLimit-Limit": {
+            "description": "The maximum number of requests allowed in the time window",
+            "schema": {
+              "type": "integer",
+              "example": 100
+            }
+          },
+          "X-RateLimit-Remaining": {
+            "description": "The number of requests remaining in the current window",
+            "schema": {
+              "type": "integer",
+              "example": 0
+            }
+          },
+          "X-RateLimit-Reset": {
+            "description": "Unix timestamp when the rate limit resets",
+            "schema": {
+              "type": "integer",
+              "example": 1640995200
+            }
+          },
+          "Retry-After": {
+            "description": "Number of seconds until rate limit resets",
+            "schema": {
+              "type": "integer",
+              "example": 60
+            }
+          }
+        },
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "Rate limit exceeded. Please try again later.",
+              "code": "RATE_LIMIT_EXCEEDED",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "details": {
+                "limit": 100,
+                "remaining": 0,
+                "resetAt": "2024-01-01T12:01:00.000Z"
+              },
+              "requestId": "req_7g8h9i0j1k2l"
+            }
+          }
+        }
+      },
+      "InternalServerError": {
+        "description": "Internal Server Error - An unexpected error occurred",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "An unexpected error occurred. Please try again later.",
+              "code": "INTERNAL_SERVER_ERROR",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "requestId": "req_8h9i0j1k2l3m"
+            }
+          }
+        }
+      },
+      "ServiceUnavailable": {
+        "description": "Service Unavailable - The server is temporarily unable to handle the request",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/ErrorResponse"
+            },
+            "example": {
+              "error": "Service temporarily unavailable. Please try again later.",
+              "code": "SERVICE_UNAVAILABLE",
+              "timestamp": "2024-01-01T12:00:00.000Z",
+              "requestId": "req_9i0j1k2l3m4n"
+            }
+          }
+        }
+      }
+    },
+    "parameters": {
+      "PageParam": {
+        "name": "page",
+        "in": "query",
+        "description": "Page number for pagination (1-indexed)",
+        "required": false,
+        "schema": {
+          "type": "integer",
+          "minimum": 1,
+          "default": 1,
+          "example": 1
+        }
+      },
+      "PageSizeParam": {
+        "name": "pageSize",
+        "in": "query",
+        "description": "Number of items per page",
+        "required": false,
+        "schema": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 20,
+          "example": 20
+        }
+      },
+      "SortParam": {
+        "name": "sort",
+        "in": "query",
+        "description": "Sort field and direction (e.g., createdAt:desc, name:asc)",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "pattern": "^[a-zA-Z]+:(asc|desc)$",
+          "example": "createdAt:desc"
+        }
+      },
+      "SearchParam": {
+        "name": "search",
+        "in": "query",
+        "description": "Search query to filter results",
+        "required": false,
+        "schema": {
+          "type": "string",
+          "minLength": 1,
+          "example": "john"
+        }
+      }
+    }
+  }
+}
